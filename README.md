@@ -78,7 +78,10 @@ All times are local to Santa Clara (Pacific Daylight Time, UTC−7). This is a p
 | Time | Session |
 | --- | --- |
 | 09:00–09:15 | Welcome and introduction to the symposium questions. |
-| 09:15–10:30 | Opening lightning talks and discussion on reliable health AI, neuro-symbolic reasoning, and formal verification. Speaker lineup to be confirmed. |
+| 09:15–09:35 | Prospective lightning talk: Suchi Saria (Johns Hopkins University) · clinical prediction and decision support. |
+| 09:35–09:55 | Prospective lightning talk: Artur d’Avila Garcez (City St George’s, University of London) · neuro-symbolic learning and interpretable reasoning. |
+| 09:55–10:15 | Prospective lightning talk: Clark Barrett (Stanford University) · formal verification of AI systems. |
+| 10:15–10:30 | Joint discussion and questions. |
 | 10:30–11:00 | Coffee break. |
 | 11:00–12:30 | Contributed talks on reliable health AI and on memory, knowledge representation, and causal reasoning in other settings, followed by discussion. |
 | 12:30–14:00 | Lunch. |
@@ -146,7 +149,7 @@ We will provide readable materials, allow time for questions, and offer written 
 
 ## Speakers
 
-The Monday lightning-talk lineup is not yet confirmed. The invited industry speakers below are listed in the preliminary program; times and talk titles are subject to confirmation.
+The Monday lightning-talk lineup is not yet confirmed. The three proposed speakers and their suggested topics are listed in the [preliminary program](#program). The invited industry speakers below are listed in the preliminary program; times and talk titles are subject to confirmation.
 
 ### Invited speakers on Tuesday
 
@@ -176,7 +179,7 @@ Talk titles will be announced.
 
 ### Organizing Committee
 
-For symposium questions, contact [Dr. Kaushik Roy](mailto:kroy2@ua.edu).
+The organizing committee brings together the two proposal teams. For symposium questions, contact [Dr. Kaushik Roy](mailto:kroy2@ua.edu).
 
 <div class="people-grid">
 
@@ -234,69 +237,61 @@ For symposium questions, contact [Dr. Kaushik Roy](mailto:kroy2@ua.edu).
 <p><a href="mailto:aashraf@crimson.ua.edu">aashraf@crimson.ua.edu</a></p>
 </div>
 
-</div>
-
-### Proposed organizing collaborators
-
-The collaborators below are proposed for the combined program. Committee roles remain to be confirmed.
-
-<div class="people-grid">
-
-<div class="person-card proposal-organizer">
+<div class="person-card">
 <div class="portrait-placeholder" aria-hidden="true">AN</div>
 <h3>Apurva Narayan</h3>
 <p><strong>Health and trustworthy AI</strong><br />Western University.</p>
 </div>
 
-<div class="person-card proposal-organizer">
+<div class="person-card">
 <div class="portrait-placeholder" aria-hidden="true">RSN</div>
 <h3>Runjhun Saran Narayan</h3>
 <p><strong>Program coordination · Participant and artifact logistics</strong><br />University of Waterloo.</p>
 </div>
 
-<div class="person-card proposal-organizer">
+<div class="person-card">
 <div class="portrait-placeholder" aria-hidden="true">HQ</div>
 <h3>Hong Qin</h3>
 <p><strong>Technical program coordination · Verification-focused sessions</strong><br />Old Dominion University.</p>
 </div>
 
-<div class="person-card proposal-organizer">
+<div class="person-card">
 <div class="portrait-placeholder" aria-hidden="true">UR</div>
 <h3>Umair Rehman</h3>
 <p><strong>Outreach · Industry engagement and demonstrations</strong><br />Western University.</p>
 </div>
 
-<div class="person-card proposal-organizer">
+<div class="person-card">
 <div class="portrait-placeholder" aria-hidden="true">IS</div>
 <h3>Ilia Sucholutsky</h3>
 <p><strong>Human–AI alignment · Program committee and invited-speaker outreach</strong><br />Purdue University.</p>
 </div>
 
-<div class="person-card proposal-organizer">
+<div class="person-card">
 <div class="portrait-placeholder" aria-hidden="true">DL</div>
 <h3>Dhanashree Lele</h3>
 <p><strong>Applied machine learning and deployment · Practitioner engagement</strong><br />University of Illinois System.</p>
 </div>
 
-<div class="person-card proposal-organizer">
+<div class="person-card">
 <div class="portrait-placeholder" aria-hidden="true">BS</div>
 <h3>Biplav Srivastava</h3>
 <p><strong>Neuro-symbolic and trusted AI · Theory-to-practice, use cases, policy evidence, and benchmarks</strong><br />University of South Carolina.</p>
 </div>
 
-<div class="person-card proposal-organizer">
+<div class="person-card">
 <div class="portrait-placeholder" aria-hidden="true">AM</div>
 <h3>Abhinav Mathur</h3>
 <p><strong>Responsible AI and platform integrity · Industry deployment</strong><br />Google.</p>
 </div>
 
-<div class="person-card proposal-organizer">
+<div class="person-card">
 <div class="portrait-placeholder" aria-hidden="true">PS</div>
 <h3>Pragya Sharma</h3>
 <p><strong>Risk analytics and statistical modeling · High-stakes evidence and evaluation</strong><br />Nationwide.</p>
 </div>
 
-<div class="person-card proposal-organizer">
+<div class="person-card">
 <div class="portrait-placeholder" aria-hidden="true">BK</div>
 <h3>Björn Krüger</h3>
 <p><strong>Digital health and telemedicine · Clinical deployment and wearable sensing</strong><br />University of Bonn.</p>
