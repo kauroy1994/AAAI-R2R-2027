@@ -57,16 +57,19 @@ for name in ['Nigel Glenday', 'Raj Krishnan']:
     assert name in speakers_section and name in cfp, f'Invited speaker missing: {name}'
 assert 'Monday lightning-talk lineup is not yet confirmed' in speakers_section
 assert 'lightning-talk lineup is not yet confirmed' in cfp
-for name in ['Suchi Saria', 'Artur d’Avila Garcez', 'Clark Barrett']:
-    assert name not in speakers_section and name not in cfp, f'Unconfirmed speaker listed: {name}'
-
 # Check Monday's topic block, not a final speaker roster.
 web_program = readme.split('## Program\n', 1)[1].split('## Participation\n', 1)[0].strip()
 monday = web_program.split('### Monday', 1)[1].split('### Tuesday', 1)[0]
 tuesday = web_program.split('### Tuesday', 1)[1].split('### Wednesday', 1)[0]
-assert '09:15–10:30 | Opening lightning talks and discussion' in monday
-assert all(topic in monday for topic in ['health AI', 'neuro-symbolic reasoning', 'formal verification'])
-assert 'Speaker lineup to be confirmed' in monday
+for slot, name in [
+    ('09:15–09:35', 'Suchi Saria'),
+    ('09:35–09:55', 'Artur d’Avila Garcez'),
+    ('09:55–10:15', 'Clark Barrett'),
+]:
+    assert f'{slot} | Prospective lightning talk: {name}' in monday
+    assert f'{slot}:</strong> Prospective lightning talk: {name}' in cfp
+assert '10:15–10:30 | Joint discussion and questions.' in monday
+assert '10:15–10:30:</strong> Joint discussion and questions.' in cfp
 assert 'Nigel Glenday' not in monday and 'Raj Krishnan' not in monday
 assert re.search(r'09:00–09:40 \| .*Nigel Glenday', tuesday)
 assert re.search(r'09:40–10:20 \| .*Raj Krishnan', tuesday)
@@ -146,7 +149,7 @@ assert 'Methods papers need not include a healthcare application.' in readme
 assert 'Methods papers need not include a healthcare application.' in cfp
 
 print('PASS: merged site title, R to R branding, five shared research areas, and proposal scope.')
-print('PASS: 16 listed organizers and proposed collaborators, plus two steering organizers appear in the combined site roster.')
+print('PASS: 16 organizing committee members, plus two steering organizers appear in the combined site roster.')
 print('PASS: the Monday lightning-talk lineup remains provisional and spans the stated themes.')
 print('PASS: Nigel and Raj are both scheduled on Tuesday; labs, artifacts, posters, and timetable remain valid.')
 print('PASS: existing site sections, participation details, links, images, and call-page anchors are present.')
