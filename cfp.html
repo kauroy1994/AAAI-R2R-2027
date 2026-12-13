@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#9e1b32">
-  <meta name="description" content="Call for papers and participation for Reasoning to Readiness, a proposed AAAI 2027 Spring Symposium.">
-  <title>Call for Papers | Reasoning to Readiness</title>
+  <meta name="description" content="Call for papers and participation for R to R: Neuro Symbolic and Verifiable AI for Safe Intelligent Systems, a proposed AAAI 2027 Spring Symposium.">
+  <title>Call for Papers | R to R</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <style>
     :root {
@@ -26,7 +26,7 @@
     .masthead .frame, footer .frame { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
     .masthead .frame { padding-block: 1rem; }
     .brand { display: flex; align-items: center; gap: .8rem; color: var(--ink); text-decoration: none; }
-    .monogram { background: var(--crimson); color: white; width: 3rem; height: 3rem; display: grid; place-items: center; font-weight: 800; font-size: 1.2rem; }
+    .monogram { background: var(--crimson); color: white; width: 4.3rem; height: 3rem; display: grid; place-items: center; font-weight: 800; font-size: .9rem; letter-spacing: 0; white-space: nowrap; }
     .brand-text, .eyebrow, .nav-label, .number { font-weight: 750; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; }
     .brand small { display: block; color: var(--muted); font-size: .7rem; }
     .button { display: inline-block; padding: .6rem .9rem; border: 1px solid currentColor; text-decoration: none; font-weight: 650; font-size: .88rem; }
@@ -107,8 +107,8 @@
   <header class="masthead">
     <div class="frame">
       <a class="brand" href="./">
-        <span class="monogram" aria-hidden="true">R2R</span>
-        <span><span class="brand-text">Reasoning to Readiness</span><small>Proposed AAAI 2027 Spring Symposium</small></span>
+        <span class="monogram" aria-hidden="true">R to R</span>
+        <span><span class="brand-text">Reasoning to Readiness</span><small>Neuro Symbolic and Verifiable AI for Safe Intelligent Systems</small></span>
       </a>
       <a class="button" href="https://forms.gle/RUvA879SEs7ypqVc9">Express interest</a>
     </div>
@@ -120,9 +120,9 @@
   </div></div>
 
   <div class="hero"><div class="frame">
-    <p class="eyebrow">Reasoning to Readiness · R2R</p>
-    <h1>Call for Papers<br>and Participation</h1>
-    <p class="subtitle">Neuro-Symbolic and Causal Architectures for Reliable AI Agents</p>
+      <p class="eyebrow">R to R · Reasoning to Readiness</p>
+      <h1>Call for Papers<br>and Participation</h1>
+      <p class="subtitle">Neuro Symbolic and Verifiable AI for Safe Intelligent Systems</p>
   </div></div>
 
   <div class="frame layout">
@@ -130,6 +130,7 @@
       <span class="nav-label">In this call</span>
       <a href="#scope">Scope</a>
       <a href="#topics">Topics</a>
+      <a href="#outcomes">Format and outcomes</a>
       <a href="#formats">Contribution formats</a>
       <a href="#posters">Talks and posters</a>
       <a href="#speakers">Speakers</a>
@@ -141,38 +142,49 @@
 
     <main id="main">
       <section id="scope" aria-labelledby="scope-title">
-        <h2 id="scope-title">How should we evaluate AI agents?</h2>
-        <p class="question">How can we tell when an AI agent is ready for use beyond a demonstration?</p>
-        <p>Reasoning to Readiness will bring together researchers, developers, practitioners, and students to study how memory, knowledge, rules, and causal models affect an agent's reliability. We welcome research, case studies, early work, and negative results from simulations, prototypes, pilots, and practical use.</p>
-        <p>Participants will compare approaches, discuss results, and work through labs. We aim to develop useful guidance on what to test before a pilot, how to report results, and which decisions should remain with people.</p>
-        <p class="notice"><strong>AAAI acceptance is pending.</strong> Submissions will open after acceptance; expressions of interest are welcome now.</p>
+        <h2 id="scope-title">What evidence shows an AI system is ready?</h2>
+        <p class="question">What evidence shows an AI system is ready for use beyond a demonstration?</p>
+        <p>Reasoning to Readiness asks what evidence is needed before an AI system can be trusted in practice. Healthcare is a starting point: a system used for clinical prediction, decision support, imaging, or monitoring must show where it works, where it fails, and when a person should intervene. Similar questions arise in industry, public services, and other domains. We invite research that uses neuro-symbolic or causal reasoning, formal verification, and empirical evaluation to answer those questions.</p>
+        <p>The program pairs research talks with two practical labs, an artifact demonstration session, posters, and a panel. We welcome real deployment cases and negative results, including methods that worked in the lab but did not hold up in practice.</p>
+        <p class="notice"><strong>Proposed symposium.</strong> Submissions have not opened; expressions of interest are welcome now.</p>
       </section>
 
       <section id="topics" aria-labelledby="topics-title">
         <h2 id="topics-title">Topics of interest</h2>
-        <p>Contributions may address one or more of the following areas.</p>
+        <p>We welcome clinicians, public-health researchers, computer scientists, and practitioners from industry, government, and other fields. Methods papers need not include a healthcare application.</p>
         <div class="topics">
           <article class="topic">
             <span class="number">01</span>
-            <h3>Cognitive architectures and memory</h3>
-            <p>Memory, learning, planning, and human review; sources and revision of stored knowledge; reuse of skills across tasks; and the effects of learning on earlier capabilities.</p>
+            <h3>Reliability in healthcare and other domains</h3>
+            <p>How do systems perform when data are incomplete, workflows change, or results differ across populations? We welcome work on clinical prediction, imaging, and monitoring alongside studies in industrial operations, public services, and other settings.</p>
           </article>
           <article class="topic">
             <span class="number">02</span>
-            <h3>Neuro-symbolic reasoning and action</h3>
-            <p>Knowledge graphs, ontologies, rules, and executable checks. Explain how these change the agent's decisions, which actions they check or authorize, and how they handle missing or conflicting information.</p>
+            <h3>Neuro-symbolic reasoning, memory, and action</h3>
+            <p>How do knowledge graphs, logic, constraints, and memory change what a system can infer or do? Studies may examine where knowledge comes from, how it is updated, or how a system handles conflicting evidence.</p>
           </article>
           <article class="topic">
             <span class="number">03</span>
             <h3>Causal reasoning and decision support</h3>
-            <p>Causal models, interventions, counterfactual questions, and uncertainty. Explain the assumptions behind a conclusion and when the agent should ask for more information or human help.</p>
+            <p>What assumptions justify a claim about the effects of an action? We welcome work on interventions, counterfactuals, and uncertainty, including when a system should request more information or defer to a person.</p>
           </article>
           <article class="topic">
             <span class="number">04</span>
-            <h3>Evaluation and practical use</h3>
-            <p>Integration with existing systems, access permissions, changes in operating conditions, security, error detection, recovery, cost, and staff effort.</p>
+            <h3>Formal verification and safety</h3>
+            <p>Which properties can be established, under what assumptions, and which failure modes still need testing? Topics include verification of models, agents, and AI-enabled software, as well as specification, oversight, and recovery.</p>
+          </article>
+          <article class="topic">
+            <span class="number">05</span>
+            <h3>Deployment evidence and reproducibility</h3>
+            <p>What evidence would justify a pilot or continued use? We welcome evaluations against current practice, benchmarks, reusable artifacts, and reports of methods that did not work as expected.</p>
           </article>
         </div>
+      </section>
+
+      <section id="outcomes" aria-labelledby="outcomes-title">
+        <h2 id="outcomes-title">Format and expected outcomes</h2>
+        <p>The program pairs clinical evaluation and formal assurance with hands-on agent testing. It brings together invited and contributed talks, two practical labs, posters, an artifact session, and a panel. In the artifact session, short demonstrations will be followed by discussion. Where possible, contributors should bring documentation and an executable example. Demonstrations are not a separate publication track.</p>
+        <p>Planned outcomes include a shared research agenda, candidate benchmarks and evaluation questions, evidence-based guidance for AI policy, new cross-disciplinary collaborations, and reproducible artifacts. A public follow-up summary will be prepared with contributor consent.</p>
       </section>
 
       <section id="formats" aria-labelledby="formats-title">
@@ -210,17 +222,18 @@
       </section>
 
       <section id="speakers" aria-labelledby="speakers-title">
-        <h2 id="speakers-title">Invited speakers</h2>
-        <h3>Nigel Glenday · Monday, March 22, 09:20–10:00</h3>
+        <h2 id="speakers-title">Preliminary speaker program</h2>
+        <p>The Monday opening session is planned around reliable health AI, neuro-symbolic reasoning, and formal verification. The lightning-talk lineup is not yet confirmed. The invited industry talks below are provisional.</p>
+        <h3>Nigel Glenday · Tuesday, March 23, 09:00–09:40</h3>
         <p>Nigel Glenday is the founder and CEO of Graphite Atlas, which maps business processes and develops automation and AI systems. He previously held CFO and COO roles in asset management. His work connects business operations with the practical use of AI. <a href="https://www.graphiteatlas.com/">Company profile</a>.</p>
-        <h3>Raj Krishnan · Tuesday, March 23, 09:00–09:40</h3>
+        <h3>Raj Krishnan · Tuesday, March 23, 09:40–10:20</h3>
         <p>Raj Krishnan is the founder and CEO of AI For Services, a company developing AI applications for business processes. Its work includes automating requests for proposals and customer-support workflows, and connecting AI applications with existing enterprise systems. <a href="https://aiforservices.com/">Company website</a>.</p>
         <p>Talk titles will be announced.</p>
       </section>
 
       <section id="evidence" aria-labelledby="evidence-title">
         <h2 id="evidence-title">What to include</h2>
-        <p>Describe what you are studying, how you evaluate it, what you have found, and what remains uncertain. For early work, explain the tests you plan to run.</p>
+        <p>State the claim or question, the setting, and the evidence you can provide. Empirical studies should report test conditions and failure cases. Verification papers should state the property, assumptions, and scope of the guarantee. Position papers and early work should explain how the claim could be tested.</p>
         <ol>
           <li><strong>Problem and purpose.</strong> Explain the task, intended users, and decisions the agent may make.</li>
           <li><strong>Approach and comparison.</strong> Describe the learned models, knowledge, rules, checks, or causal models. Where possible, compare the approach with a simpler alternative using similar information and resources.</li>
@@ -228,7 +241,8 @@
           <li><strong>Human review.</strong> Explain which decisions need approval and what happens when the system needs help or must stop.</li>
         </ol>
         <div class="example">
-          <h3>Example: supplier delays and approval decisions</h3>
+          <h3>Paired examples: clinical referrals and supplier approvals</h3>
+          <p>In a fictional referral workflow, test whether a system flags missing records and routes the case to a person rather than filling gaps with guesses. The same test can be adapted to a public-service application or an industrial workflow.</p>
           <p>Compare an agent with and without an approval check. Test outdated supplier information and a missing approval, separately and together. Record unauthorized actions, requests for human help, response time, and the decisions that still require an operations manager.</p>
         </div>
         <p>Share only material you have permission to release. If data or code cannot be shared, explain the restriction and provide an anonymized example, a simulation, or a description of the tests where possible.</p>
@@ -240,8 +254,8 @@
 
       <section id="review" aria-labelledby="review-title">
         <h2 id="review-title">Review and discussion</h2>
-        <p>Reviews will consider relevance, clarity, the methods and results appropriate to the submission, and its value for discussion. We plan at least two reviews by reviewers without conflicts for each paper and case study. Early work and position papers will be assessed on their question, argument, and proposed tests. Poster abstracts will be assessed using the same criteria at a level appropriate to their length.</p>
-        <p>Presentations and posters will contribute to discussion throughout the meeting. Lab 1, on Monday, March 22, 14:00–15:30, will focus on designing an agent for supplier delays and approval decisions. Lab 2, on Tuesday, March 23, 11:00–12:30, will test outdated information, missing approvals, and tool failures. Participants will also compare their findings with a case from service operations. We plan to summarize useful evaluation methods, examples of failures, and open research questions.</p>
+        <p>Reviews will consider relevance, clarity, the strength of the evidence for the type of contribution, and what it adds to the discussion. We plan at least two reviews by reviewers without conflicts for each paper and case study. Early work and position papers will be assessed on their question, argument, and proposed tests. Poster abstracts will be assessed using the same criteria at a level appropriate to their length.</p>
+        <p>Presentations and posters will contribute to discussion throughout the meeting. Lab 1, on Monday, March 22, 14:00–15:30, will focus on designing an agent for supplier delays and approval decisions. Lab 2, on Tuesday, March 23, 11:00–12:30, will test outdated information, missing approvals, and tool failures. Participants will compare the findings across two fictional settings: service operations and clinical referrals. In both cases, they will test how a system handles incomplete information and when it asks a person to review the next step. We plan to summarize useful evaluation methods, examples of failures, and open research questions.</p>
       </section>
 
       <section id="organizers" aria-labelledby="organizers-title">
@@ -252,15 +266,17 @@
         <p>Alessandro Oltramari (Bosch Research and Carnegie Bosch Institute) and Amit Sheth (University of South Carolina) guide the symposium's scope and research program.</p>
         <p><a href="./#steering-organizers">Steering organizer profiles</a> · <a href="https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/amitsheth.php">Prof. Sheth’s faculty profile</a></p>
         <p><a href="./#organizers">Organizer profiles and contact details</a> · <a href="https://eng.ua.edu/eng-directory/dr-noorbakhsh-amiri-golilarz/">Dr. Amiri Golilarz’s UA profile</a></p>
+        <h3>Proposed organizing collaborators</h3>
+        <p>The collaborators below are proposed for the combined program. Committee roles remain to be confirmed.</p>
+        <p>Apurva Narayan (Western University; health and trustworthy AI), Runjhun Saran Narayan (University of Waterloo; program and artifact coordination), Hong Qin (Old Dominion University; verification-focused program), Umair Rehman (Western University; outreach and demonstrations), Ilia Sucholutsky (Purdue University; human–AI alignment), Dhanashree Lele (University of Illinois System; applied machine learning and deployment), Biplav Srivastava (University of South Carolina; neuro-symbolic and trusted AI), Abhinav Mathur (Google; responsible AI and platform integrity), Pragya Sharma (Nationwide; risk analytics and evaluation), and Björn Krüger (University of Bonn; digital health and telemedicine).</p>
       </section>
 
       <section id="participate" aria-labelledby="participate-title">
         <h2 id="participate-title">Dates and participation</h2>
-        <p><strong>Proposed symposium: March 22–24, 2027, at Santa Clara University, California.</strong> Submission deadlines, the submission site, formatting, and publication arrangements will be announced after acceptance and coordination with AAAI.</p>
+        <p><strong>Proposed symposium: March 22–24, 2027, at Santa Clara University, California.</strong> Submissions have not opened. The organizers will announce deadlines, submission instructions, and publication arrangements after confirmation from AAAI.</p>
         <p>Presentations, including posters, will be in person. All participants, including organizers, must register with AAAI. See the <a href="https://aaai.org/conference/spring-symposia/aaai-2027-spring-symposium-series-call-for-proposal/">official AAAI guidance</a>.</p>
         <div class="interest">
           <h3>Interested in taking part?</h3>
-          <p>As of November 17, 2026, 65 potential participants have responded to the interest form.</p>
           <p>Please complete the interest form. You can express interest without committing to attend.</p>
           <a class="button" href="https://forms.gle/RUvA879SEs7ypqVc9">Express interest</a>
         </div>

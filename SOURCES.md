@@ -1,6 +1,6 @@
 # Sources and verification
 
-Updated November 17, 2026.
+Updated December 12, 2026.
 
 ## AAAI requirements and dates
 
@@ -31,8 +31,8 @@ Alessandro Oltramari and Prof. Amit Sheth serve as steering organizers for the s
 
 ## Invited speakers and biographies
 
-- **Nigel Glenday:** assigned by the lead organizer to Monday, March 22, 09:20–10:00. [Graphite Atlas](https://www.graphiteatlas.com/) identifies him as founder and CEO and describes his previous CFO/COO work in asset management. Its company description supports the bio's account of process mapping, automation, and AI. His [professional profile](https://github.com/nigelglenday/) supplies nglenday@graphiteatlas.com.
-- **Raj Krishnan:** assigned by the lead organizer to Tuesday, March 23, 09:00–09:40. The [company's public profile](https://sg.linkedin.com/company/aiforservices) lists him at AI For Services and describes business-process automation, RFP automation, support automation, and integration with existing enterprise systems. The [company website](https://aiforservices.com/) returned HTTP 200 during this review. The lead organizer confirmed on November 13, 2026 that Raj is the founder and CEO of AI For Services. His email, raj@aiforservices.com, was supplied by the lead organizer.
+- **Nigel Glenday:** assigned to Tuesday, March 23, 09:00–09:40, in the merged website draft. [Graphite Atlas](https://www.graphiteatlas.com/) identifies him as founder and CEO and describes his previous CFO/COO work in asset management. Its company description supports the bio's account of process mapping, automation, and AI. His [professional profile](https://github.com/nigelglenday/) supplies nglenday@graphiteatlas.com.
+- **Raj Krishnan:** assigned to Tuesday, March 23, 09:40–10:20, in the merged website draft. The [company's public profile](https://sg.linkedin.com/company/aiforservices) lists him at AI For Services and describes business-process automation, RFP automation, support automation, and integration with existing enterprise systems. The [company website](https://aiforservices.com/) returned HTTP 200 during this review. The lead organizer confirmed on November 13, 2026 that Raj is the founder and CEO of AI For Services. His email, raj@aiforservices.com, was supplied by the lead organizer.
 - Speaker assignments come from the lead organizer's instructions. Talk titles have not been supplied and are not invented.
 
 ## Program and presentation formats
@@ -55,7 +55,15 @@ Accepted papers not selected for oral talks and accepted poster abstracts will b
 
 ## Website and supporting files
 
-The README powers the homepage through index.md. Speakers and Organizers have separate navigation entries and sections. Steering Organizers is a subsection within Organizers. Eight portraits were provided by the organizing team. Dr. Amiri Golilarz’s portrait comes from UA and Prof. Sheth’s from the University of South Carolina; see PHOTO-SOURCES.md. The SVG banner and text have been edited to use plain language. UA-inspired colors follow [UA's published palette](https://brand.ua.edu/colors/); no institutional logos are used.
+The README powers the homepage through index.md. Speakers and Organizers have separate navigation entries and sections. Steering Organizers is a subsection within Organizers. Eight portraits were provided by the organizing team. Dr. Amiri Golilarz’s portrait comes from UA and Prof. Sheth’s from the University of South Carolina; see PHOTO-SOURCES.md. Newly added proposal organizers and prospective speakers use initials instead of unsourced portraits. The SVG banner and text have been edited to use plain language. UA-inspired colors follow [UA's published palette](https://brand.ua.edu/colors/); no institutional logos are used.
+
+## Verifiable AI proposal content used on the merged website
+
+The user-provided file `SSS-27_Proposals_10(1).pdf` gives the proposal title **Neuro Symbolic and Verifiable AI for Safe Intelligent Systems**, a broad attendance range of 40–75, the additional ten organizers, six research themes, expected outcomes, and a prospective speaker list. Their affiliations, roles, and emails on the website are transcribed from that supplied proposal; they are not independently represented here as confirmed agreements to serve.
+
+The proposal's speaker table is labelled prospective keynote and invited speakers and does not provide a distinct named lightning-talk slate. For the website draft, Suchi Saria, Artur d’Avila Garcez, and Clark Barrett are selected from that prospective list for proposed Monday lightning talks, ordered by health AI, neuro-symbolic reasoning, and verification. Their availability and participation are unconfirmed.
+
+The existing site places Nigel Glenday and Raj Krishnan on Tuesday, March 23. The original R to R program details, labs, contribution formats, accessibility notes, participation count, and references remain on the merged site. The repository's existing five-page proposal source/PDF remains a separate archived package and is excluded from the website.
 
 The [interest form](https://forms.gle/RUvA879SEs7ypqVc9) resolves to a Google Form titled “AAAI Spring Symposium—Expression of Interest”. No response or participant name is inferred from the existence of the form.
 
