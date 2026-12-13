@@ -53,23 +53,20 @@ assert len(re.findall(r'class="person-card(?: [^"]*)?"', web_committee)) == 16
 assert web_steering.count('class="person-card steering-card"') == 2
 
 speakers_section = readme.split('## Speakers\n', 1)[1].split('## Organizers\n', 1)[0]
-speakers = [
-    'Suchi Saria', 'Artur d’Avila Garcez', 'Clark Barrett',
-    'Nigel Glenday', 'Raj Krishnan',
-]
-for name in speakers:
-    assert name in speakers_section and name in cfp, f'Speaker missing from website/call: {name}'
-assert 'prospective invitees' in speakers_section
-assert 'not confirmed participants' in speakers_section
+for name in ['Nigel Glenday', 'Raj Krishnan']:
+    assert name in speakers_section and name in cfp, f'Invited speaker missing: {name}'
+assert 'Monday lightning-talk lineup is not yet confirmed' in speakers_section
+assert 'lightning-talk lineup is not yet confirmed' in cfp
+for name in ['Suchi Saria', 'Artur d’Avila Garcez', 'Clark Barrett']:
+    assert name not in speakers_section and name not in cfp, f'Unconfirmed speaker listed: {name}'
 
-# The first day is ordered from health AI to neuro-symbolic reasoning to formal
-# verification. Nigel and Raj are both on day two, as requested.
+# Check Monday's topic block, not a final speaker roster.
 web_program = readme.split('## Program\n', 1)[1].split('## Participation\n', 1)[0].strip()
 monday = web_program.split('### Monday', 1)[1].split('### Tuesday', 1)[0]
 tuesday = web_program.split('### Tuesday', 1)[1].split('### Wednesday', 1)[0]
-assert re.search(r'09:15–09:35 \| .*Suchi Saria', monday)
-assert re.search(r'09:35–09:55 \| .*Artur d’Avila Garcez', monday)
-assert re.search(r'09:55–10:15 \| .*Clark Barrett', monday)
+assert '09:15–10:30 | Opening lightning talks and discussion' in monday
+assert all(topic in monday for topic in ['health AI', 'neuro-symbolic reasoning', 'formal verification'])
+assert 'Speaker lineup to be confirmed' in monday
 assert 'Nigel Glenday' not in monday and 'Raj Krishnan' not in monday
 assert re.search(r'09:00–09:40 \| .*Nigel Glenday', tuesday)
 assert re.search(r'09:40–10:20 \| .*Raj Krishnan', tuesday)
@@ -96,12 +93,12 @@ assert day_minutes == [330, 330, 180], f'Incomplete timetable: {day_minutes}'
 
 # The existing R to R content, links, images, and participation details remain.
 for title in [
-    'Overview', 'Research agenda', 'Industry readiness', 'Symposium format and expected outcomes',
+    'Overview', 'Research agenda', 'Readiness in healthcare and other domains', 'Symposium format and expected outcomes',
     'Program', 'Participation', 'Speakers', 'Organizers', 'Dates and status', 'References',
 ]:
     assert f'## {title}' in readme, f'Missing website section: {title}'
 for phrase in [
-    '65 potential participants', 'Lab 1: Designing an agent',
+    'Lab 1: Designing an agent',
     'Lab 2: Testing failures and recovery', 'supplier-delay and approval process',
     'Tuesday, March 23, 16:00–17:00', 'Up to 4 pages', 'Up to 2 pages',
     'Up to 1 page', 'AAAI’s event Code of Conduct applies',
@@ -142,9 +139,15 @@ assert 'R to R' in cfp and 'R2R' not in cfp
 for name in existing_organizers + steering + ['Nigel Glenday', 'Raj Krishnan']:
     assert name in proposal and name in pdf_text, f'Archived proposal artifact lost existing name: {name}'
 
-print('PASS: merged site title, R to R branding, six retained research areas, and proposal scope.')
-print('PASS: 16 operating organizers and two steering organizers appear in the combined site roster.')
-print('PASS: the selected Monday lightning talks are ordered by health, neuro-symbolic, then verification themes.')
+agenda = readme.split('## Research agenda\n', 1)[1].split('## Readiness in healthcare and other domains', 1)[0]
+themes = re.findall(r'^### (.+)$', agenda, re.M)
+assert len(themes) == 5 and all(f'<h3>{theme}</h3>' in cfp for theme in themes)
+assert 'Methods papers need not include a healthcare application.' in readme
+assert 'Methods papers need not include a healthcare application.' in cfp
+
+print('PASS: merged site title, R to R branding, five shared research areas, and proposal scope.')
+print('PASS: 16 listed organizers and proposed collaborators, plus two steering organizers appear in the combined site roster.')
+print('PASS: the Monday lightning-talk lineup remains provisional and spans the stated themes.')
 print('PASS: Nigel and Raj are both scheduled on Tuesday; labs, artifacts, posters, and timetable remain valid.')
 print('PASS: existing site sections, participation details, links, images, and call-page anchors are present.')
 print('PASS: the separate five-page proposal artifact remains intact and internally available.')
