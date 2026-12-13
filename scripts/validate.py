@@ -25,9 +25,9 @@ assert all((page.extract_text() or '').strip() for page in pdf.pages)
 proposal_title = 'Neuro Symbolic and Verifiable AI for Safe Intelligent Systems'
 assert proposal_title in readme and proposal_title in cfp
 assert proposal_title in (root / '_config.yml').read_text(encoding='utf-8')
-for content in [readme, cfp, layout, (root / 'assets/favicon.svg').read_text(encoding='utf-8')]:
-    assert 'R to R' in content, 'The exact R to R name must remain visible.'
-    assert 'R2R' not in content, 'Use the exact spaced name R to R on the public site.'
+for content in [readme, cfp, layout, (root / 'assets/favicon.svg').read_text(encoding='utf-8'), (root / 'assets/banner.svg').read_text(encoding='utf-8'), (root / '_config.yml').read_text(encoding='utf-8')]:
+    assert 'R2R' in content, 'The R2R name must remain visible.'
+    assert 'R to R' not in content and 'R TO R' not in content, 'Use R2R on the public site.'
 
 existing_organizers = [
     'Kaushik Roy', 'Shahram Rahimi', 'Subash Neupane',
@@ -135,7 +135,7 @@ for target in call.targets:
     elif not target.startswith(('https:', 'http:', 'mailto:')):
         assert (root / urlsplit(target).path).exists(), f'Broken call-page link: {target}'
 assert 'id="outcomes"' in cfp
-assert 'R to R' in cfp and 'R2R' not in cfp
+assert 'R2R' in cfp and 'R to R' not in cfp
 
 # The separate archived package is unchanged and still contains its original
 # organizer/speaker roster and five-page structure.
@@ -148,7 +148,7 @@ assert len(themes) == 5 and all(f'<h3>{theme}</h3>' in cfp for theme in themes)
 assert 'Methods papers need not include a healthcare application.' in readme
 assert 'Methods papers need not include a healthcare application.' in cfp
 
-print('PASS: merged site title, R to R branding, five shared research areas, and proposal scope.')
+print('PASS: merged site title, R2R branding, five shared research areas, and proposal scope.')
 print('PASS: 16 organizing committee members, plus two steering organizers appear in the combined site roster.')
 print('PASS: the Monday lightning-talk lineup remains provisional and spans the stated themes.')
 print('PASS: Nigel and Raj are both scheduled on Tuesday; labs, artifacts, posters, and timetable remain valid.')

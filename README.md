@@ -1,6 +1,6 @@
-![R to R: Reasoning to Readiness and Neuro Symbolic and Verifiable AI for Safe Intelligent Systems](assets/banner.svg)
+![R2R: Reasoning to Readiness and Neuro Symbolic and Verifiable AI for Safe Intelligent Systems](assets/banner.svg)
 
-# Reasoning to Readiness (R to R)
+# Reasoning to Readiness (R2R)
 
 ### Neuro Symbolic and Verifiable AI for Safe Intelligent Systems
 
@@ -121,7 +121,7 @@ The 90-minute contributed-paper session will include short talks and questions. 
 
 ### Express interest now
 
-Complete the **[interest form](https://forms.gle/RUvA879SEs7ypqVc9)** with your name, affiliation, and interests, or contact [Dr. Kaushik Roy](mailto:kroy2@ua.edu?subject=R%20to%20R%202027%20expression%20of%20interest). You can express interest without committing to attend.
+Complete the **[interest form](https://forms.gle/RUvA879SEs7ypqVc9)** with your name, affiliation, and interests, or contact [Dr. Kaushik Roy](mailto:kroy2@ua.edu?subject=R2R%202027%20expression%20of%20interest). You can express interest without committing to attend.
 
 In the form, please indicate whether we may include your name and affiliation in the proposal and whether you agree to a public listing.
 
@@ -332,7 +332,7 @@ Scientific direction for the symposium’s scope and research program.
 | Organizer proposal due to AAAI | November 17, 2026. |
 | Symposium acceptance | Not confirmed on this site. |
 | AAAI series registration opens | December 29, 2026. |
-| R to R paper/case submission deadline | Not announced; contingent on symposium acceptance. |
+| R2R paper/case submission deadline | Not announced; contingent on symposium acceptance. |
 | Invited industry talks | Nigel Glenday and Raj Krishnan, provisionally Tuesday, March 23. |
 | Opening lightning talks | Monday, March 22; speakers to be announced. |
 | Proposed symposium | March 22–24, 2027 at Santa Clara University. |
