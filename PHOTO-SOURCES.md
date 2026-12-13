@@ -12,7 +12,7 @@ Updated November 12, 2026. The organizing team supplied eight portraits. Dr. Ami
 | Himanshu Tripathi | Student organizer | [Photo](assets/organizers/himanshu-tripathi.jpg) |
 | Ashraf Abdul-Muumin | Student organizer | [Photo](assets/organizers/ashraf-abdul-muumin.jpg) |
 | Amit Sheth | Steering organizer | [Photo](assets/organizers/amit-sheth.jpg) |
-| Nigel Glenday | Invited speaker, Monday | [Photo](assets/organizers/nigel-glenday.jpg) |
+| Nigel Glenday | Invited speaker, Tuesday | [Photo](assets/organizers/nigel-glenday.jpg) |
 | Raj Krishnan | Invited speaker, Tuesday | [Photo](assets/organizers/raj-krishnan.jpg) |
 
 The team is responsible for permission to publish portraits and for approving profile details.

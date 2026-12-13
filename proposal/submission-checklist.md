@@ -1,5 +1,7 @@
 # Submission checklist
 
+> This checklist describes the repository’s original proposal package. A separate website-refresh branch may merge another proposal’s content into the public site without changing this archived submission package.
+
 Reviewed November 17, 2026 against the [official AAAI 2027 Spring Symposium call](https://aaai.org/conference/spring-symposia/aaai-2027-spring-symposium-series-call-for-proposal/).
 
 **Status: all eight organizers have agreed to serve; the five-page EasyChair submission copy includes all 65 potential participants and a summary of 17 statements.** This package has not been submitted to EasyChair.
@@ -53,4 +55,4 @@ Keep replies and correspondence privately. Use `resources/interest-register-temp
 
 ## Validation
 
-Run `python scripts/build_proposal.py` and `python scripts/validate.py` for the public copy. Build the submission copy with `python scripts/build_proposal.py --source private/proposal-submission.md --output private/proposal-submission.pdf`, then run `python scripts/validate_submission.py` to check all 65 names and affiliations, the statement summary, schedules, contacts, and page count. The validator checks six committee organizers, two steering organizers, and two speakers in the correct sections, both lab sessions, the poster session, identical website and proposal schedules, local links, portraits, and the PDF page count. Source provenance and remote URL results appear in [SOURCES.md](../SOURCES.md). Check main-branch validation and Pages deployment in [GitHub Actions](https://github.com/kauroy1994/AAAI-Symposium-Concept/actions).
+Run `python scripts/build_proposal.py` and `python scripts/validate.py` for the public copy. Build the submission copy with `python scripts/build_proposal.py --source private/proposal-submission.md --output private/proposal-submission.pdf`, then run `python scripts/validate_submission.py` to check all 65 names and affiliations, the statement summary, schedules, contacts, and page count. The validator checks the merged website roster, selected Monday lightning talks, Tuesday invited speakers, both lab sessions, the poster session, local links, portraits, and the separate proposal PDF's page count. Source provenance and remote URL results appear in [SOURCES.md](../SOURCES.md). Check main-branch validation and Pages deployment in [GitHub Actions](https://github.com/kauroy1994/AAAI-Symposium-Concept/actions).
