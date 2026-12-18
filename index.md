@@ -2,4 +2,4 @@
 layout: default
 ---
 {% capture homepage %}{% include_relative README.md %}{% endcapture %}
-{{ homepage | markdownify }}
+{{ homepage | split: '<!-- overview -->' | last | markdownify }}

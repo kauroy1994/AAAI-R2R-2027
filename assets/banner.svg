@@ -1,1 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc"><title id="title">R2R: Reasoning to Readiness · Neuro Symbolic and Verifiable AI for Safe Intelligent Systems</title><desc id="desc">A diagram connecting knowledge, cause and effect, evaluation, and practical use for health AI, neuro-symbolic reasoning, formal verification, and AI safety, in crimson, gray, and white.</desc><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#9e1b32"/><stop offset="1" stop-color="#721226"/></linearGradient></defs><rect width="1200" height="300" fill="url(#bg)"/><g fill="none" stroke="white" opacity=".09"><circle cx="1100" cy="150" r="280"/><circle cx="1100" cy="150" r="210"/><circle cx="1100" cy="150" r="140"/><path d="M0 250H1200M0 50H1200"/></g><text x="55" y="67" font-family="Arial,sans-serif" fill="white" font-size="13" letter-spacing="4">REASONING, EVALUATION, AND PRACTICAL USE</text><g stroke="white" stroke-opacity=".55" stroke-width="2"><path d="M105 150H1080"/><path d="M105 150L165 110M105 150L165 190M165 110L225 150M165 190L225 150M165 110V190"/></g><g fill="white"><circle cx="105" cy="150" r="9"/><circle cx="165" cy="110" r="7"/><circle cx="165" cy="190" r="7"/><circle cx="225" cy="150" r="9"/></g><g fill="#9e1b32" stroke="white" stroke-width="2"><circle cx="450" cy="150" r="35"/><rect x="690" y="115" width="70" height="70" rx="12"/><rect x="990" y="115" width="100" height="70" rx="35"/></g><g stroke="white" stroke-width="3" fill="none"><path d="M430 150H467M455 138L467 150L455 162M705 150L719 163L745 136M1020 150H1060M1047 137L1060 150L1047 163"/></g><g font-family="Arial,sans-serif" fill="white" font-size="17" text-anchor="middle"><text x="165" y="240">Use knowledge</text><text x="450" y="240">Study cause and effect</text><text x="725" y="240">Evaluate results</text><text x="1040" y="240">Review practical use</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="title">
+<title id="title">R2R · A bridge across the Santa Clara Valley at sunset</title>
+<defs>
+  <linearGradient id="sky" x2=".65" y2="1"><stop stop-color="#721632"/><stop offset="1" stop-color="#c34f45"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#721632"/><stop offset=".3" stop-color="#721632" stop-opacity=".55"/><stop offset=".56" stop-color="#721632" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe5ad"/><stop offset="1" stop-color="#feab68"/></linearGradient>
+  <pattern id="lines" width="5" height="7" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#ffc59c" stroke-width="1" opacity=".25"/></pattern>
+  <path id="tree" d="M0 0C-25-10 -7-110 0-128Q28-16 3 0V11H0Z"/>
+  <path id="arch" fill-rule="evenodd" d="M0 0H161V190H0ZM12 190V105a68 68 0 0 1 136 0V190Z"/>
+  <g id="span">
+    <use href="#arch" fill="#4c122b"/>
+    <path fill="#f7ad78" d="M0 0H161V165H155V103A75 75 0 0 0 5 103V165H0Z"/>
+    <path fill="none" stroke="#9e3440" stroke-width="2" d="M0 102A80 80 0 0 1 160 102M0 9H161"/>
+  </g>
+</defs>
+<path fill="url(#sky)" d="M0 0H800V440H0Z"/>
+<g fill="none" stroke="#ffd59b" stroke-opacity=".26">
+  <circle cx="535" cy="191" r="154"/><circle cx="535" cy="191" r="181"/>
+  <path d="M140 192H800M534 0V300M196 233L386 101 504 125 652 52 732 112 811 32M386 101L535 192 652 52 800 182"/>
+</g>
+<circle cx="535" cy="191" r="125" fill="url(#sun)"/>
+<g fill="#ffdd9d"><circle cx="386" cy="101" r="5"/><circle cx="652" cy="52" r="5"/><circle cx="732" cy="112" r="4"/><circle cx="354" cy="192" r="3"/></g>
+<path fill="#e78a60" d="M0 334L250 163 329 213 382 174 464 217 494 210 541 239 615 201 643 211 748 140 800 147V440H0Z"/>
+<path fill="#bd4a47" d="M0 320L280 196 372 242 399 234 507 266 678 199 742 216 800 200V440H0Z"/>
+<path fill="#973042" d="M0 305Q166 128 427 300T800 219V440H0Z"/>
+<path fill="#641a37" d="M0 390Q390 420 800 222V440H0Z"/>
+<path fill="url(#lines)" d="M0 390Q390 420 800 222V440H0Z"/>
+<g fill="#56132d">
+  <use href="#tree" transform="translate(687 258) scale(.69)"/><use href="#tree" transform="translate(716 258) scale(1.13)"/><use href="#tree" transform="translate(747 258) scale(.87)"/>
+  <use href="#tree" transform="translate(303 259) scale(.65)"/><use href="#tree" transform="translate(280 259) scale(.8)"/>
+</g>
+<g transform="translate(0 265)"><use href="#span"/><use href="#span" x="160"/><use href="#span" x="320"/><use href="#span" x="480"/><use href="#span" x="640"/></g>
+<path stroke="#51152b" stroke-width="10" d="M0 260H800"/>
+<path stroke="#ffcb8f" stroke-width="3" d="M0 255H800M0 265H800"/>
+<path fill="#491027" d="M0 302Q231 275 376 379T800 362V440H0Z"/>
+<path fill="#380f23" d="M0 384Q290 476 588 393T800 324V440H0Z"/>
+<path fill="url(#fade)" d="M0 0H800V440H0Z"/>
+</svg>

@@ -1,5 +1,5 @@
-title: Neuro Symbolic and Verifiable AI for Safe Intelligent Systems
-description: R2R (Reasoning to Readiness), a proposed AAAI 2027 Spring Symposium on reliable, verifiable, and safe AI systems.
+title: "Reasoning to Readiness (R2R): Neuro Symbolic and Verifiable AI for Safe Intelligent Systems"
+description: "An AAAI 2027 Spring Symposium on reasoning, verification and safe AI in healthcare, industry and public services. March 22–24 at Santa Clara University."
 url: https://kauroy1994.github.io
 baseurl: /AAAI-Symposium-Concept
 lang: en
@@ -7,17 +7,16 @@ markdown: kramdown
 kramdown:
   input: GFM
   hard_wrap: false
+easychair_url:
 exclude:
   - scripts
   - build
   - private
   - proposal
+  - resources
   - requirements.txt
   - MAINTAINING.md
   - SOURCES.md
   - README.md
   - .github
   - PHOTO-SOURCES.md
-  - resources/outreach.md
-  - resources/interest-register-template.csv
-  - resources/evidence-contract.md

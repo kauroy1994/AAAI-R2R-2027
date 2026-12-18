@@ -1,304 +1,37 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#9e1b32">
-  <meta name="description" content="Call for papers and participation for R2R: Neuro Symbolic and Verifiable AI for Safe Intelligent Systems, a proposed AAAI 2027 Spring Symposium.">
-  <title>Call for Papers | R2R</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <style>
-    :root {
-      --crimson: #9e1b32; --deep: #721226; --gray: #828a8f;
-      --ink: #252a31; --muted: #515c65; --line: #dce0e3;
-      --paper: #fff; --wash: #f5f5f3; --tint: #faf0f2;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-padding-top: 1rem; }
-    body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.65 system-ui, sans-serif; }
-    a { color: var(--crimson); text-underline-offset: .2em; }
-    a:hover { color: var(--deep); }
-    a:focus-visible { outline: 3px solid var(--crimson); outline-offset: 4px; }
-    .skip { position: absolute; left: 1rem; top: -5rem; background: white; padding: .75rem; z-index: 1; }
-    .skip:focus { top: 1rem; }
-    .frame { width: min(100% - 3rem, 73rem); margin-inline: auto; }
-    .masthead { border-top: 6px solid var(--crimson); border-bottom: 1px solid var(--line); }
-    .masthead .frame, footer .frame { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-    .masthead .frame { padding-block: 1rem; }
-    .brand { display: flex; align-items: center; gap: .8rem; color: var(--ink); text-decoration: none; }
-    .monogram { background: var(--crimson); color: white; width: 4.3rem; height: 3rem; display: grid; place-items: center; font-weight: 800; font-size: .9rem; letter-spacing: 0; white-space: nowrap; }
-    .brand-text, .eyebrow, .nav-label, .number { font-weight: 750; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; }
-    .brand small { display: block; color: var(--muted); font-size: .7rem; }
-    .button { display: inline-block; padding: .6rem .9rem; border: 1px solid currentColor; text-decoration: none; font-weight: 650; font-size: .88rem; }
-    .button:hover { background: var(--tint); }
-    .status { background: var(--wash); border-bottom: 1px solid var(--line); }
-    .status .frame { padding-block: .55rem; display: flex; flex-wrap: wrap; gap: .2rem 1rem; align-items: baseline; }
-    .status strong { color: var(--crimson); }
-    .status span { color: var(--muted); font-size: .85rem; }
-    .hero { color: white; background: linear-gradient(115deg, var(--crimson), var(--deep)); overflow: hidden; }
-    .hero .frame { position: relative; isolation: isolate; padding-block: clamp(2.25rem, 7vw, 5rem); }
-    .hero .frame::after { content: ""; position: absolute; z-index: -1; right: -7rem; top: -5rem; width: 30rem; aspect-ratio: 1; border-radius: 50%; background: repeating-radial-gradient(circle, transparent 0 49px, #ffffff20 50px 51px); pointer-events: none; }
-    h1, h2, .question { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; line-height: 1.12; }
-    h1 { margin: .55rem 0 1rem; font-size: clamp(2.7rem, 7.2vw, 5.55rem); letter-spacing: -.045em; }
-    .hero .subtitle { max-width: 40rem; margin: 0; font-size: clamp(1.03rem, 2.5vw, 1.35rem); }
-    .hero .eyebrow { margin: 0; }
-    .layout { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: clamp(1.75rem, 4.2vw, 4.5rem); padding-block: 2.5rem 4.5rem; }
-    .contents { align-self: start; position: sticky; top: 1.5rem; padding-left: 1rem; border-left: 1px solid var(--gray); }
-    .contents a { display: block; padding-block: .3rem; color: var(--muted); font-size: .87rem; text-decoration: none; }
-    .contents a:hover { text-decoration: underline; }
-    .nav-label, .number { color: var(--crimson); }
-    main { min-width: 0; }
-    main section + section { border-top: 1px solid var(--line); margin-top: 2.6rem; padding-top: 2.1rem; }
-    h2 { color: var(--deep); font-size: clamp(1.95rem, 4vw, 2.65rem); margin: 0 0 .9rem; letter-spacing: -.025em; }
-    h3 { font-size: 1.07rem; line-height: 1.35; margin: 0 0 .45rem; }
-    p { margin: 0 0 .85rem; }
-    .question { color: var(--deep); font-size: clamp(1.3rem, 3vw, 1.85rem); max-width: 38rem; }
-    .notice, .example { background: var(--tint); border-left: 4px solid var(--crimson); padding: .9rem 1rem; }
-    .notice { margin-top: 1.2rem; font-size: .91rem; }
-    .topics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
-    .topic { border: 1px solid var(--line); border-top: 3px solid var(--crimson); padding: 1rem; }
-    .topic .number { display: block; margin-bottom: .35rem; }
-    .topic p, .example p { margin: 0; }
-    .topic p { font-size: .94rem; }
-    .tracks { margin: 1.15rem 0 0; }
-    .tracks > div { padding: .85rem 1rem; border-bottom: 1px solid var(--line); }
-    .tracks > div:first-child { border-top: 1px solid var(--line); }
-    .tracks > div:nth-child(odd) { background: var(--wash); }
-    .tracks dt { font-weight: 750; }
-    .tracks dt span { color: var(--deep); font-size: .8rem; white-space: nowrap; margin-left: .3rem; }
-    .tracks dd { margin: .15rem 0 0; }
-    ol { margin: .75rem 0 1.2rem; padding-left: 1.35rem; }
-    li + li { margin-top: .45rem; }
-    .example { margin: 1rem 0; }
-    .resources { margin: 0; display: flex; flex-wrap: wrap; gap: .35rem 1rem; font-size: .9rem; }
-    .interest { border: 1px solid var(--line); border-top: 3px solid var(--crimson); padding: 1.2rem; background: var(--wash); }
-    .interest .button { background: var(--crimson); color: white; }
-    .interest .button:hover { background: var(--deep); }
-    footer { border-top: 4px solid var(--crimson); background: var(--wash); color: var(--muted); font-size: .84rem; padding-block: 1.3rem; }
-    @media (max-width: 48rem) {
-      .frame { width: min(100% - 2rem, 73rem); }
-      .layout { display: block; padding-block: 1.4rem 3rem; }
-      .contents { position: static; display: flex; flex-wrap: wrap; gap: 0 .85rem; border-left: 0; border-bottom: 1px solid var(--line); padding: 0 0 .65rem; margin-bottom: 1.4rem; }
-      .nav-label { width: 100%; }
-    }
-    @media (max-width: 32rem) {
-      .topics { grid-template-columns: 1fr; }
-      .hero .frame::after { right: -17rem; }
-    }
-    @media print {
-      @page { margin: 15mm; }
-      .skip, .contents, .masthead .button, footer { display: none; }
-      .frame { width: auto; }
-      .hero, .monogram { background: none; color: var(--deep); }
-      .hero .frame { padding-block: 1rem; }
-      .hero .frame::after { display: none; }
-      h1 { font-size: 30pt; }
-      h2 { font-size: 19pt; break-after: avoid; }
-      h3 { break-after: avoid; }
-      body { font-size: 10pt; }
-      .layout { display: block; padding-block: .5rem; }
-      main section + section { margin-top: 1rem; padding-top: .8rem; }
-      .topic, .tracks > div, .example, .interest { break-inside: avoid; }
-    }
-  </style>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="frame">
-      <a class="brand" href="./">
-        <span class="monogram" aria-hidden="true">R2R</span>
-        <span><span class="brand-text">Reasoning to Readiness</span><small>Neuro Symbolic and Verifiable AI for Safe Intelligent Systems</small></span>
-      </a>
-      <a class="button" href="https://forms.gle/RUvA879SEs7ypqVc9">Express interest</a>
-    </div>
-  </header>
+---
+layout: default
+call: true
+title: Call for Participation
+description: Submit full papers, short papers or tool demonstrations to Reasoning to Readiness by January 21, 2027. AAAI Spring Symposium at Santa Clara University.
+---
+{% capture source %}{% include_relative README.md %}{% endcapture %}
+{{ source | split: '<!-- formats -->' | last | split: '<!-- endformats -->' | first | replace: 'Call for Participation', 'Submission formats' | markdownify }}
 
-  <div class="status"><div class="frame">
-    <strong class="eyebrow">Proposed symposium</strong>
-    <span>March 22–24, 2027 · Santa Clara University, California</span>
-  </div></div>
+<h2 id="submission">How to submit</h2>
+<ol>
+  <li>Choose a format and prepare a PDF using the <a href="https://aaai.org/authorkit27/">AAAI Author Kit (ZIP)</a>. Include the abstract in the main text.</li>
+  <li>Describe the question or task, the method you used and the evidence behind your conclusions. For demonstrations, explain what the audience will see and how the tool responds when something goes wrong.</li>
+  <li>Submit your PDF to R2R through EasyChair by <strong>January 21, 2027</strong>.</li>
+</ol>
+<div class="notice" id="easychair">
+{% if site.easychair_url %}
+<a class="button" href="{{ site.easychair_url | escape }}">Submit to R2R on EasyChair ↗</a>
+{% else %}
+<strong>EasyChair submission link</strong>
+<p>We’ll post the R2R submission link here as soon as AAAI provides it.</p>
+{% endif %}
+</div>
+<h2 id="scope">What we welcome</h2>
+<p>When should an AI system act, ask for more information or defer to a person? We invite researchers, clinicians, students and practitioners to share results and tools that help answer that question.</p>
+<ul>
+  <li><strong>Full papers</strong> can report a completed study, a formal result or lessons from deploying a system. Explain how your findings compare with earlier work.</li>
+  <li><strong>Short papers</strong> can present an early result, a focused case study, a position or a negative finding. Tell us what the result changes and what remains open.</li>
+  <li><strong>Tool demonstrations</strong> should show a working system. For example, you might demonstrate a verifier that catches an unsafe action or a clinical assistant that flags an incomplete referral.</li>
+</ul>
+{{ source | split: '<!-- topics -->' | last | split: '<!-- formats -->' | first | markdownify }}
 
-  <div class="hero"><div class="frame">
-      <p class="eyebrow">R2R · Reasoning to Readiness</p>
-      <h1>Call for Papers<br>and Participation</h1>
-      <p class="subtitle">Neuro Symbolic and Verifiable AI for Safe Intelligent Systems</p>
-  </div></div>
-
-  <div class="frame layout">
-    <nav class="contents" aria-label="On this page">
-      <span class="nav-label">In this call</span>
-      <a href="#scope">Scope</a>
-      <a href="#topics">Topics</a>
-      <a href="#outcomes">Format and outcomes</a>
-      <a href="#formats">Contribution formats</a>
-      <a href="#posters">Talks and posters</a>
-      <a href="#speakers">Speakers</a>
-      <a href="#organizers">Organizers</a>
-      <a href="#evidence">What to include</a>
-      <a href="#review">Review and program</a>
-      <a href="#participate">Dates and participation</a>
-    </nav>
-
-    <main id="main">
-      <section id="scope" aria-labelledby="scope-title">
-        <h2 id="scope-title">What evidence shows an AI system is ready?</h2>
-        <p class="question">What evidence shows an AI system is ready for use beyond a demonstration?</p>
-        <p>Reasoning to Readiness asks what evidence is needed before an AI system can be trusted in practice. Healthcare is a starting point: a system used for clinical prediction, decision support, imaging, or monitoring must show where it works, where it fails, and when a person should intervene. Similar questions arise in industry, public services, and other domains. We invite research that uses neuro-symbolic or causal reasoning, formal verification, and empirical evaluation to answer those questions.</p>
-        <p>The program pairs research talks with two practical labs, an artifact demonstration session, posters, and a panel. We welcome real deployment cases and negative results, including methods that worked in the lab but did not hold up in practice.</p>
-        <p class="notice"><strong>Proposed symposium.</strong> Submissions have not opened; expressions of interest are welcome now.</p>
-      </section>
-
-      <section id="topics" aria-labelledby="topics-title">
-        <h2 id="topics-title">Topics of interest</h2>
-        <p>We welcome clinicians, public-health researchers, computer scientists, and practitioners from industry, government, and other fields. Methods papers need not include a healthcare application.</p>
-        <div class="topics">
-          <article class="topic">
-            <span class="number">01</span>
-            <h3>Reliability in healthcare and other domains</h3>
-            <p>How do systems perform when data are incomplete, workflows change, or results differ across populations? We welcome work on clinical prediction, imaging, and monitoring alongside studies in industrial operations, public services, and other settings.</p>
-          </article>
-          <article class="topic">
-            <span class="number">02</span>
-            <h3>Neuro-symbolic reasoning, memory, and action</h3>
-            <p>How do knowledge graphs, logic, constraints, and memory change what a system can infer or do? Studies may examine where knowledge comes from, how it is updated, or how a system handles conflicting evidence.</p>
-          </article>
-          <article class="topic">
-            <span class="number">03</span>
-            <h3>Causal reasoning and decision support</h3>
-            <p>What assumptions justify a claim about the effects of an action? We welcome work on interventions, counterfactuals, and uncertainty, including when a system should request more information or defer to a person.</p>
-          </article>
-          <article class="topic">
-            <span class="number">04</span>
-            <h3>Formal verification and safety</h3>
-            <p>Which properties can be established, under what assumptions, and which failure modes still need testing? Topics include verification of models, agents, and AI-enabled software, as well as specification, oversight, and recovery.</p>
-          </article>
-          <article class="topic">
-            <span class="number">05</span>
-            <h3>Deployment evidence and reproducibility</h3>
-            <p>What evidence would justify a pilot or continued use? We welcome evaluations against current practice, benchmarks, reusable artifacts, and reports of methods that did not work as expected.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="outcomes" aria-labelledby="outcomes-title">
-        <h2 id="outcomes-title">Format and expected outcomes</h2>
-        <p>The program pairs clinical evaluation and formal assurance with hands-on agent testing. It brings together invited and contributed talks, two practical labs, posters, an artifact session, and a panel. In the artifact session, short demonstrations will be followed by discussion. Where possible, contributors should bring documentation and an executable example. Demonstrations are not a separate publication track.</p>
-        <p>Planned outcomes include a shared research agenda, candidate benchmarks and evaluation questions, evidence-based guidance for AI policy, new cross-disciplinary collaborations, and reproducible artifacts. A public follow-up summary will be prepared with contributor consent.</p>
-      </section>
-
-      <section id="formats" aria-labelledby="formats-title">
-        <h2 id="formats-title">Contribution formats</h2>
-        <p>We plan to accept the following contribution formats.</p>
-        <dl class="tracks">
-          <div>
-            <dt>Research and position papers</dt>
-            <dd>Long papers: up to 4 pages. Short papers: up to 2 pages. Present a method, study, or research argument, with available results or a clear plan for testing it. Early work and negative results are welcome.</dd>
-          </div>
-          <div>
-            <dt>Industry and operational case studies <span>Up to 4 pages</span></dt>
-            <dd>Describe the problem, current practice or comparison, results, and limitations. State whether the work is a simulation, laboratory study, pilot, or production system. Authors from any affiliation may submit cases.</dd>
-          </div>
-          <div>
-            <dt>Demonstrations <span>Up to 2 pages</span></dt>
-            <dd>Describe the system and provide instructions for running it or replaying its results. Include an example of a failure, invalid action, or missing information and explain how the system responds.</dd>
-          </div>
-          <div>
-            <dt>Poster abstracts <span>Up to 1 page</span></dt>
-            <dd>Summarize the question, approach, available findings, and points for discussion. Accepted abstracts will be presented in the dedicated poster session.</dd>
-          </div>
-          <div>
-            <dt>Participation statements <span>Up to 1 page</span></dt>
-            <dd>Explain the problem or experience you would bring to the meeting and a question you would like to discuss. Students and practitioners are encouraged to contribute.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="posters" aria-labelledby="posters-title">
-        <h2 id="posters-title">Program highlights and presentation formats</h2>
-        <p>Times are provisional and shown in Santa Clara local time (PDT, UTC−7).</p>
-        <ul>
-          <li><strong>Monday, March 22, 09:15–09:35:</strong> Prospective lightning talk: Suchi Saria (Johns Hopkins University) · clinical prediction and decision support.</li>
-          <li><strong>Monday, March 22, 09:35–09:55:</strong> Prospective lightning talk: Artur d’Avila Garcez (City St George’s, University of London) · neuro-symbolic learning and interpretable reasoning.</li>
-          <li><strong>Monday, March 22, 09:55–10:15:</strong> Prospective lightning talk: Clark Barrett (Stanford University) · formal verification of AI systems.</li>
-          <li><strong>Monday, March 22, 10:15–10:30:</strong> Joint discussion and questions.</li>
-          <li><strong>Monday, March 22, 11:00–12:30:</strong> Contributed talks on reliable health AI and on memory, knowledge representation, and causal reasoning in other settings, followed by discussion.</li>
-          <li><strong>Monday, March 22, 14:00–15:30:</strong> Lab 1: designing an agent for supplier delays and approval decisions.</li>
-          <li><strong>Tuesday, March 23, 09:00–09:40:</strong> Invited talk and discussion: Nigel Glenday (Graphite Atlas).</li>
-          <li><strong>Tuesday, March 23, 09:40–10:20:</strong> Invited talk and discussion: Raj Krishnan (AI For Services).</li>
-          <li><strong>Tuesday, March 23, 11:00–12:30:</strong> Lab 2: testing outdated information, missing approvals, and tool failures.</li>
-          <li><strong>Tuesday, March 23, 14:00–14:45:</strong> Artifact demonstrations: tools, datasets, benchmarks, and verification methods for healthcare, industry, and public services.</li>
-          <li><strong>Tuesday, March 23, 16:00–17:00:</strong> Poster session: accepted papers and poster abstracts, with discussion at each poster.</li>
-          <li><strong>Wednesday, March 24, 09:00–10:30:</strong> Lab reports and discussion of which safety properties can be verified and which require more testing.</li>
-        </ul>
-        <p>A limited number of accepted papers will be selected for the 90-minute contributed-paper session. Other accepted papers and accepted poster abstracts will be presented as posters. Authors will be available at their posters to discuss their work with participants.</p>
-        <p>The same review criteria apply to papers presented orally and as posters. See the <a href="./#program">full preliminary program</a> for the remaining sessions.</p>
-      </section>
-
-      <section id="speakers" aria-labelledby="speakers-title">
-        <h2 id="speakers-title">Preliminary speaker program</h2>
-        <p>The Monday opening session is planned around reliable health AI, neuro-symbolic reasoning, and formal verification. The lightning-talk lineup is not yet confirmed. The proposed speakers and times are listed in the <a href="#posters">program highlights</a>. The invited industry talks below are provisional.</p>
-        <h3>Nigel Glenday · Tuesday, March 23, 09:00–09:40</h3>
-        <p>Nigel Glenday is the founder and CEO of Graphite Atlas, which maps business processes and develops automation and AI systems. He previously held CFO and COO roles in asset management. His work connects business operations with the practical use of AI. <a href="https://www.graphiteatlas.com/">Company profile</a>.</p>
-        <h3>Raj Krishnan · Tuesday, March 23, 09:40–10:20</h3>
-        <p>Raj Krishnan is the founder and CEO of AI For Services, a company developing AI applications for business processes. Its work includes automating requests for proposals and customer-support workflows, and connecting AI applications with existing enterprise systems. <a href="https://aiforservices.com/">Company website</a>.</p>
-        <p>Talk titles will be announced.</p>
-      </section>
-
-      <section id="evidence" aria-labelledby="evidence-title">
-        <h2 id="evidence-title">What to include</h2>
-        <p>State the claim or question, the setting, and the evidence you can provide. Empirical studies should report test conditions and failure cases. Verification papers should state the property, assumptions, and scope of the guarantee. Position papers and early work should explain how the claim could be tested.</p>
-        <ol>
-          <li><strong>Problem and purpose.</strong> Explain the task, intended users, and decisions the agent may make.</li>
-          <li><strong>Approach and comparison.</strong> Describe the learned models, knowledge, rules, checks, or causal models. Where possible, compare the approach with a simpler alternative using similar information and resources.</li>
-          <li><strong>Results and limitations.</strong> Report test conditions, sample sizes, uncertainty, and failures. Include response time, cost, and human effort where relevant.</li>
-          <li><strong>Human review.</strong> Explain which decisions need approval and what happens when the system needs help or must stop.</li>
-        </ol>
-        <div class="example">
-          <h3>Paired examples: clinical referrals and supplier approvals</h3>
-          <p>In a fictional referral workflow, test whether a system flags missing records and routes the case to a person rather than filling gaps with guesses. The same test can be adapted to a public-service application or an industrial workflow.</p>
-          <p>Compare an agent with and without an approval check. Test outdated supplier information and a missing approval, separately and together. Record unauthorized actions, requests for human help, response time, and the decisions that still require an operations manager.</p>
-        </div>
-        <p>Share only material you have permission to release. If data or code cannot be shared, explain the restriction and provide an anonymized example, a simulation, or a description of the tests where possible.</p>
-        <p class="resources">
-          <a href="https://github.com/kauroy1994/AAAI-Symposium-Concept/blob/main/resources/evaluation-worksheet.md">Evaluation worksheet</a>
-          <a href="https://github.com/kauroy1994/AAAI-Symposium-Concept/blob/main/resources/case-study-template.md">Case-study guide</a>
-        </p>
-      </section>
-
-      <section id="review" aria-labelledby="review-title">
-        <h2 id="review-title">Review and discussion</h2>
-        <p>Reviews will consider relevance, clarity, the strength of the evidence for the type of contribution, and what it adds to the discussion. We plan at least two reviews by reviewers without conflicts for each paper and case study. Early work and position papers will be assessed on their question, argument, and proposed tests. Poster abstracts will be assessed using the same criteria at a level appropriate to their length.</p>
-        <p>Presentations and posters will contribute to discussion throughout the meeting. Lab 1, on Monday, March 22, 14:00–15:30, will focus on designing an agent for supplier delays and approval decisions. Lab 2, on Tuesday, March 23, 11:00–12:30, will test outdated information, missing approvals, and tool failures. Participants will compare the findings across two fictional settings: service operations and clinical referrals. In both cases, they will test how a system handles incomplete information and when it asks a person to review the next step. We plan to summarize useful evaluation methods, examples of failures, and open research questions.</p>
-      </section>
-
-      <section id="organizers" aria-labelledby="organizers-title">
-        <h2 id="organizers-title">Organizing committee</h2>
-        <p>Kaushik Roy, Shahram Rahimi, Subash Neupane, Noorbakhsh Amiri Golilarz, Himanshu Tripathi, and Ashraf Abdul-Muumin.</p>
-        <p>Apurva Narayan (Western University; health and trustworthy AI), Runjhun Saran Narayan (University of Waterloo; program and artifact coordination), Hong Qin (Old Dominion University; verification-focused program), Umair Rehman (Western University; outreach and demonstrations), Ilia Sucholutsky (Purdue University; human–AI alignment), Dhanashree Lele (University of Illinois System; applied machine learning and deployment), Biplav Srivastava (University of South Carolina; neuro-symbolic and trusted AI), Abhinav Mathur (Google; responsible AI and platform integrity), Pragya Sharma (Nationwide; risk analytics and evaluation), and Björn Krüger (University of Bonn; digital health and telemedicine).</p>
-        <p>Dr. Noorbakhsh Amiri Golilarz is an Assistant Professor of Computer Science at The University of Alabama and Director of the BRAINS Lab. His research includes AI, computer vision, robotics, and cognitive neuroscience.</p>
-        <h3>Steering Organizers</h3>
-        <p>Alessandro Oltramari (Bosch Research and Carnegie Bosch Institute) and Amit Sheth (University of South Carolina) guide the symposium's scope and research program.</p>
-        <p><a href="./#steering-organizers">Steering organizer profiles</a> · <a href="https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/amitsheth.php">Prof. Sheth’s faculty profile</a></p>
-        <p><a href="./#organizers">Organizer profiles and contact details</a> · <a href="https://eng.ua.edu/eng-directory/dr-noorbakhsh-amiri-golilarz/">Dr. Amiri Golilarz’s UA profile</a></p>
-      </section>
-
-      <section id="participate" aria-labelledby="participate-title">
-        <h2 id="participate-title">Dates and participation</h2>
-        <p><strong>Proposed symposium: March 22–24, 2027, at Santa Clara University, California.</strong> Submissions have not opened. The organizers will announce deadlines, submission instructions, and publication arrangements after confirmation from AAAI.</p>
-        <p>Presentations, including posters, will be in person. All participants, including organizers, must register with AAAI. See the <a href="https://aaai.org/conference/spring-symposia/aaai-2027-spring-symposium-series-call-for-proposal/">official AAAI guidance</a>.</p>
-        <div class="interest">
-          <h3>Interested in taking part?</h3>
-          <p>Please complete the interest form. You can express interest without committing to attend.</p>
-          <a class="button" href="https://forms.gle/RUvA879SEs7ypqVc9">Express interest</a>
-        </div>
-      </section>
-    </main>
-  </div>
-
-  <footer><div class="frame">
-    <span>Reasoning to Readiness · Proposed AAAI Spring Symposium</span>
-    <a href="./">Symposium website</a>
-  </div></footer>
-</body>
-</html>
+<h2 id="review">Review and presentation</h2>
+<p>Reviewers will consider relevance, clarity and how well the evidence supports the claims. For a verification result, state the property and assumptions. For an empirical study, describe the comparison, test conditions and failures. Reviewers with a conflict of interest will not assess the submission.</p>
+<p>We’ll notify authors by <strong>February 12, 2027</strong> and include presentation details in the acceptance email. The camera-ready deadline for papers going to AAAI Press is <strong>February 26, 2027</strong>. We’ll share publication options with accepted authors.</p>
+<p>Monday features full and short papers as talks and posters. On Tuesday, Nigel Glenday and Raj Krishnan will speak before the live tool demonstrations. Wednesday morning is reserved for invited papers presented as talks, posters and demonstrations. <a href="./#program">View the full program</a>.</p>
+{{ source | split: '<!-- attendance -->' | last | markdownify }}

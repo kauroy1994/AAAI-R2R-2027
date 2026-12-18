@@ -2,7 +2,6 @@
 """Validate the merged public site and the separate archived proposal package."""
 from pathlib import Path
 from urllib.parse import urlsplit
-from html.parser import HTMLParser
 import re
 from pypdf import PdfReader
 
@@ -22,135 +21,106 @@ assert len(pdf.pages) == 5, 'Archived proposal must remain five pages.'
 assert proposal.count('<!-- PAGEBREAK -->') == 4
 assert all((page.extract_text() or '').strip() for page in pdf.pages)
 
-proposal_title = 'Neuro Symbolic and Verifiable AI for Safe Intelligent Systems'
-assert proposal_title in readme and proposal_title in cfp
-assert proposal_title in (root / '_config.yml').read_text(encoding='utf-8')
-for content in [readme, cfp, layout, (root / 'assets/favicon.svg').read_text(encoding='utf-8'), (root / 'assets/banner.svg').read_text(encoding='utf-8'), (root / '_config.yml').read_text(encoding='utf-8')]:
-    assert 'R2R' in content, 'The R2R name must remain visible.'
-    assert 'R to R' not in content and 'R TO R' not in content, 'Use R2R on the public site.'
+config = (root / '_config.yml').read_text(encoding='utf-8')
+index = (root / 'index.md').read_text(encoding='utf-8')
+title = 'Neuro Symbolic and Verifiable AI for Safe Intelligent Systems'
+assert title in config and title in readme
+assert layout.replace('<br>', ' ').count(title) == 2
+for data in [readme, config, layout, cfp, *(x.read_text(encoding='utf-8') for x in (root/'assets').glob('*.svg'))]:
+    assert 'R2R' in data and 'R to R' not in data
+    for obsolete in ['proposed symposium', 'forms.gle', 'express interest', 'proposal/',
+                     'call-for-proposal', 'lab 1', 'lab 2', 'participation statements',
+                     'poster abstracts', 'organizer portal', 'complimentary registration']:
+        assert obsolete not in data.lower(), obsolete
+for directory in ['private', 'proposal', 'resources']:
+    assert f'  - {directory}\n' in config
+for template in [index, cfp]:
+    assert 'include_relative README.md' in template and 'layout: default' in template
+    for marker in re.findall(r"split: '(<!-- .*? -->)'", template):
+        assert readme.count(marker) == 1, marker
+assert "split: '<!-- attendance -->' | last" in cfp
+assert readme.index('<!-- organizers -->') > readme.index('<!-- attendance -->')
+assert "split: '<!-- topics -->'" in cfp and "split: '<!-- formats -->'" in cfp
+assert readme.split('<!-- topics -->')[1].split('<!-- formats -->')[0].count('- **') == 5
 
-existing_organizers = [
-    'Kaushik Roy', 'Shahram Rahimi', 'Subash Neupane',
-    'Noorbakhsh Amiri Golilarz', 'Himanshu Tripathi', 'Ashraf Abdul-Muumin',
-]
-proposal_organizers = [
-    'Apurva Narayan', 'Runjhun Saran Narayan', 'Hong Qin', 'Umair Rehman',
-    'Ilia Sucholutsky', 'Dhanashree Lele', 'Biplav Srivastava',
-    'Abhinav Mathur', 'Pragya Sharma', 'Björn Krüger',
-]
+leads = ['Kaushik Roy', 'Apurva Narayan']
+ua = ['Shahram Rahimi', 'Subash Neupane', 'Noorbakhsh Amiri Golilarz',
+      'Himanshu Tripathi', 'Ashraf Abdul-Muumin']
+partners = ['Runjhun Saran Narayan', 'Hong Qin', 'Umair Rehman', 'Ilia Sucholutsky',
+            'Dhanashree Lele', 'Biplav Srivastava', 'Abhinav Mathur', 'Pragya Sharma', 'Björn Krüger']
 steering = ['Alessandro Oltramari', 'Amit Sheth']
-organizer_section = readme.split('## Organizers\n', 1)[1].split('## Dates and status\n', 1)[0]
-web_committee = organizer_section.split('### Steering Organizers\n', 1)[0]
-web_steering = organizer_section.split('### Steering Organizers\n', 1)[1]
-for name in existing_organizers + proposal_organizers:
-    assert name in web_committee, f'Organizer missing from combined website roster: {name}'
-for name in proposal_organizers:
-    assert name in cfp, f'Proposal organizer missing from call page: {name}'
-for name in steering:
-    assert name in web_steering and name in cfp, f'Steering organizer missing: {name}'
-    assert name not in web_committee, f'Steering organizer appears in the operating committee: {name}'
-assert len(re.findall(r'class="person-card(?: [^"]*)?"', web_committee)) == 16
-assert web_steering.count('class="person-card steering-card"') == 2
+industry = ['Nigel Glenday', 'Raj Krishnan']
+chairs, committee, advisors = re.split(r'### (?:Organizing committee|Steering organizers)',
+                                       readme.split('### Lead co-organizers')[1])
+for section, names in [(chairs, leads), (committee, ua+partners), (advisors, steering)]:
+    for name in names:
+        assert section.count(name) == 1, name
+assert chairs.count('mailto:') == 2
+for name in [leads[0]] + ua + steering + industry:
+    assert name in proposal and name in pdf_text, name
+speakers = readme.split('id="speakers"')[1].split('<!-- attendance -->')[0]
+assert 'under consideration' in speakers
+for name in ['Suchi Saria', 'Artur d’Avila Garcez', 'Clark Barrett'] + industry:
+    assert name in speakers, name
 
-speakers_section = readme.split('## Speakers\n', 1)[1].split('## Organizers\n', 1)[0]
-for name in ['Nigel Glenday', 'Raj Krishnan']:
-    assert name in speakers_section and name in cfp, f'Invited speaker missing: {name}'
-assert 'Monday lightning-talk lineup is not yet confirmed' in speakers_section
-assert 'lightning-talk lineup is not yet confirmed' in cfp
-# Check Monday's topic block, not a final speaker roster.
-web_program = readme.split('## Program\n', 1)[1].split('## Participation\n', 1)[0].strip()
-monday = web_program.split('### Monday', 1)[1].split('### Tuesday', 1)[0]
-tuesday = web_program.split('### Tuesday', 1)[1].split('### Wednesday', 1)[0]
-for slot, name in [
-    ('09:15–09:35', 'Suchi Saria'),
-    ('09:35–09:55', 'Artur d’Avila Garcez'),
-    ('09:55–10:15', 'Clark Barrett'),
-]:
-    assert f'{slot} | Prospective lightning talk: {name}' in monday
-    assert f'{slot}:</strong> Prospective lightning talk: {name}' in cfp
-assert '10:15–10:30 | Joint discussion and questions.' in monday
-assert '10:15–10:30:</strong> Joint discussion and questions.' in cfp
-assert 'Nigel Glenday' not in monday and 'Raj Krishnan' not in monday
-assert re.search(r'09:00–09:40 \| .*Nigel Glenday', tuesday)
-assert re.search(r'09:40–10:20 \| .*Raj Krishnan', tuesday)
-assert '14:00–14:45 | Artifact demonstrations:' in tuesday
-assert '14:45–15:30 | Panel and audience discussion:' in tuesday
-assert '14:00–15:30 | Lab 1:' in monday
-assert '11:00–12:30 | Lab 2:' in tuesday
-assert '16:00–17:00 | Poster session:' in tuesday
+schedule = readme.split('id="program"')[1].split('id="speakers"')[0]
+mon, tue, wed = re.split(r'<h3 id="(?:monday|tuesday|wednesday)">', schedule)[1:]
+assert mon.count('Academic talk') == 3 and 'Oral presentations' in mon and 'Poster session' in mon
+assert 'full and short papers' in mon and '17:30–18:30 | AAAI reception' in mon
+for name in industry:
+    assert name not in mon and name in tue and name in cfp
+assert '09:00–09:40 | Invited talk and discussion · Nigel Glenday' in tue
+assert '09:40–10:20 | Invited talk and discussion · Raj Krishnan' in tue
+assert '17:30–18:30 | AAAI plenary' in tue
+assert all(t in wed for t in ['Invited papers', 'Oral presentations', 'Posters', 'demonstrations'])
 
-# Check that the timetable is chronologically valid and remains within the AAAI
-# two-and-a-half-day schedule.
-day_minutes = []
-for day in web_program.split('### ')[1:]:
-    minutes, previous_end = 0, 0
-    for start, end, session in re.findall(r'^\| (\d{2}:\d{2})[–-](\d{2}:\d{2}) \| (.+) \|$', day, re.M):
-        start_min = int(start[:2]) * 60 + int(start[3:])
-        end_min = int(end[:2]) * 60 + int(end[3:])
-        assert start_min >= previous_end and end_min > start_min, 'Overlapping or invalid sessions.'
-        previous_end = end_min
-        if not any(word in session.lower() for word in ['coffee break', 'lunch', 'aaai series']):
-            minutes += end_min - start_min
-    day_minutes.append(minutes)
-assert day_minutes == [330, 330, 180], f'Incomplete timetable: {day_minutes}'
+def minutes(value):
+    return int(value[:2])*60 + int(value[-2:])
 
-# The existing R to R content, links, images, and participation details remain.
-for title in [
-    'Overview', 'Research agenda', 'Readiness in healthcare and other domains', 'Symposium format and expected outcomes',
-    'Program', 'Participation', 'Speakers', 'Organizers', 'Dates and status', 'References',
-]:
-    assert f'## {title}' in readme, f'Missing website section: {title}'
-for phrase in [
-    'Lab 1: Designing an agent',
-    'Lab 2: Testing failures and recovery', 'supplier-delay and approval process',
-    'Tuesday, March 23, 16:00–17:00', 'Up to 4 pages', 'Up to 2 pages',
-    'Up to 1 page', 'AAAI’s event Code of Conduct applies',
-]:
-    assert phrase in readme, f'Existing site information missing: {phrase}'
-assert '  - proposal\n' in (root / '_config.yml').read_text(encoding='utf-8')
-assert not re.search(r'\]\(proposal/', readme), 'Proposal files must not be linked from the public site.'
+for i, day in enumerate([mon, tue, wed]):
+    rows = re.findall(r'^\| (\d\d:\d\d)–(\d\d:\d\d) \| (.+) \|$', day, re.M)
+    breaks = {('10:30','11:00'): 'Coffee break'}
+    if i < 2:
+        breaks.update({('12:30','14:00'): 'Lunch', ('15:30','16:00'): 'Coffee break'})
+    end, duration = '09:00', 0
+    for start, stop, label in rows:
+        assert stop > start and start >= end, label
+        if label.startswith('AAAI '):
+            assert end == '17:00' and start == '17:30'
+            continue
+        assert start == end, (start, end)
+        end = stop
+        if (start, stop) in breaks:
+            assert label == breaks.pop((start, stop))
+            continue
+        if i == 1 and start >= '11:00':
+            assert 'tool demonstrations' in label
+        if i == 2:
+            assert 'Invited papers' in label
+        duration += minutes(stop) - minutes(start)
+    assert not breaks and duration == [330, 330, 180][i], (breaks, duration)
+    assert end == ['17:00','17:00','12:30'][i]
 
-for target in re.findall(r'\]\(([^)]+)\)', readme):
-    if not target.startswith(('http:', 'https:', 'mailto:', '#')):
-        assert (root / urlsplit(target).path).is_file(), f'Broken README link: {target}'
-for target in re.findall(r'<img[^>]+src="([^"]+)"', readme):
-    assert (root / target).is_file(), f'Broken portrait or image: {target}'
-
-class CallParser(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.ids, self.targets = set(), []
-    def handle_starttag(self, tag, attrs):
-        attrs = dict(attrs)
-        if 'id' in attrs:
-            self.ids.add(attrs['id'])
-        if 'href' in attrs:
-            self.targets.append(attrs['href'])
-
-call = CallParser()
-call.feed(cfp)
-for target in call.targets:
-    if target.startswith('#'):
-        assert target[1:] in call.ids, f'Broken call-page anchor: {target}'
-    elif not target.startswith(('https:', 'http:', 'mailto:')):
-        assert (root / urlsplit(target).path).exists(), f'Broken call-page link: {target}'
-assert 'id="outcomes"' in cfp
-assert 'R2R' in cfp and 'R to R' not in cfp
-
-# The separate archived package is unchanged and still contains its original
-# organizer/speaker roster and five-page structure.
-for name in existing_organizers + steering + ['Nigel Glenday', 'Raj Krishnan']:
-    assert name in proposal and name in pdf_text, f'Archived proposal artifact lost existing name: {name}'
-
-agenda = readme.split('## Research agenda\n', 1)[1].split('## Readiness in healthcare and other domains', 1)[0]
-themes = re.findall(r'^### (.+)$', agenda, re.M)
-assert len(themes) == 5 and all(f'<h3>{theme}</h3>' in cfp for theme in themes)
-assert 'Methods papers need not include a healthcare application.' in readme
-assert 'Methods papers need not include a healthcare application.' in cfp
-
-print('PASS: merged site title, R2R branding, five shared research areas, and proposal scope.')
-print('PASS: 16 organizing committee members, plus two steering organizers appear in the combined site roster.')
-print('PASS: the Monday lightning-talk lineup remains provisional and spans the stated themes.')
-print('PASS: Nigel and Raj are both scheduled on Tuesday; labs, artifacts, posters, and timetable remain valid.')
-print('PASS: existing site sections, participation details, links, images, and call-page anchors are present.')
-print('PASS: the separate five-page proposal artifact remains intact and internally available.')
+for text in [readme, cfp, layout]:
+    assert 'January 21, 2027' in text
+for text in [layout, cfp]:
+    assert 'February 12' in text and 'February 26' in text
+for line in ['Full paper | 6–8 pages', 'Short paper | 4 pages', 'Tool demonstration | 2 pages',
+             'appendix of up to **2 pages**', 'unlimited references', 'AAAI 2027 Author Kit',
+             'in person', 'February 27', 'Include an abstract']:
+    assert line in readme, line
+assert 'site.easychair_url' in cfp and 'EasyChair' in cfp
+url = re.search(r'^easychair_url:(.*)$', config, re.M)[1].strip(' "\'')
+assert not url or url.startswith('https://easychair.org/')
+ids = set(re.findall(r'id="([^"]+)"', layout + readme + cfp))
+for target in re.findall(r'(?:href|src)="([^"]+)"|\]\(([^)]+)\)', readme+cfp+layout):
+    link = ''.join(target)
+    if link.startswith(('https:', 'mailto:', '{{')):
+        continue
+    part = urlsplit(link)
+    assert (root / part.path).exists(), link
+    assert not part.fragment or part.fragment in ids, link
+print('PASS: accepted R2R site, both co-organizers, merged committee and invited speakers.')
+print('PASS: research, industry and invited program covers 330, 330 and 180 minutes.')
+print('PASS: shared call, deadlines, submission formats, links and private file exclusions.')
+print('PASS: archived five-page proposal and original roster preserved.')
