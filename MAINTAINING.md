@@ -1,6 +1,7 @@
 # R2R 2027 website
 
-GitHub Pages publishes the root of main at https://kauroy1994.github.io/AAAI-Symposium-Concept/.
+GitHub Pages publishes the root of main at https://kauroy1994.github.io/AAAI-R2R-2027/.
+The user Pages repository kauroy1994.github.io handles the previous symposium address. When replacing the call PDF, update the copy there as well so earlier direct downloads stay current.
 
 ## Updating the event
 
