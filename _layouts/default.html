@@ -7,7 +7,7 @@
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <title>{% if page.call %}Call for Participation · {% endif %}{{ site.title | escape }} · AAAI 2027</title>
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=202713">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=202714">
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
 </head>
 <body>
@@ -18,7 +18,7 @@
     <nav aria-label="Symposium">
       <a href="./#overview">Overview</a>
       <a href="./#program">Program</a>
-      <a href="./#speakers">Speakers</a>
+      <a href="#speakers">Speakers</a>
       <a href="#organizers">Organizers</a>
       <a href="#attendance">Attend</a>
       <a class="call" href="cfp.html"{% if page.call %} aria-current="page"{% endif %}>Call for Participation</a>
@@ -81,8 +81,8 @@
           <a href="#monday">Monday · Research</a>
           <a href="#tuesday">Tuesday · Industry</a>
           <a href="#wednesday">Wednesday · The bridge</a>
-          <a href="#speakers">Speakers</a>
           {% endif %}
+          <a href="#speakers">Speakers</a>
           <a href="#attendance">Attend in Santa Clara</a>
           <a href="#organizers">Organizers</a>
         </nav>

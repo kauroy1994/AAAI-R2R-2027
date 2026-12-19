@@ -94,15 +94,30 @@ The final morning is reserved for invited papers. Authors will discuss what chan
 | 10:30–11:00 | Coffee break |
 | 11:00–12:30 | Invited papers · Posters and live demonstrations |
 
+<!-- speakers -->
 <h2 id="speakers">Speakers</h2>
 
 ### Monday · Academic research
 
 The academic lineup is provisional. The following speakers and topics are under consideration.
 
-- **Suchi Saria**, Johns Hopkins University · Clinical prediction and decision support
-- **Artur d’Avila Garcez**, City St George’s, University of London · Neuro-symbolic learning and reasoning
-- **Clark Barrett**, Stanford University · Formal verification of AI systems
+<div class="roster academic">
+<article>
+<img src="assets/organizers/suchi-saria.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://www.cs.jhu.edu/~ssaria/">Suchi Saria</a></h4>
+<span>Johns Hopkins University</span><p>Clinical prediction and decision support</p></div>
+</article>
+<article>
+<img src="assets/organizers/artur-davila-garcez.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://www.staff.city.ac.uk/~aag/">Artur d’Avila Garcez</a></h4>
+<span>City St George’s, University of London</span><p>Neuro-symbolic learning and reasoning</p></div>
+</article>
+<article>
+<img src="assets/organizers/clark-barrett.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://engineering.stanford.edu/people/clark-barrett">Clark Barrett</a></h4>
+<span>Stanford University</span><p>Formal verification of AI systems</p></div>
+</article>
+</div>
 
 ### Tuesday · Industry
 
@@ -137,31 +152,105 @@ The symposium runs March 22–24, 2027, at Santa Clara University in Santa Clara
 
 ### Lead co-organizers
 
-<div class="chairs">
-<div><h4><a href="https://eng.ua.edu/eng-directory/dr-kaushik-roy/">Kaushik Roy</a></h4>The University of Alabama<br><a href="mailto:kroy2@ua.edu">kroy2@ua.edu</a></div>
-<div><h4><a href="https://space.uwo.ca/people/our-members/narayan-apurva/index.html">Apurva Narayan</a></h4>Western University<br><a href="mailto:apurva.narayan@uwo.ca">apurva.narayan@uwo.ca</a></div>
+<div class="roster chairs">
+<article>
+<img src="assets/organizers/kaushik-roy.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://eng.ua.edu/eng-directory/dr-kaushik-roy/">Kaushik Roy</a></h4>
+<span>The University of Alabama</span><p><a href="mailto:kroy2@ua.edu">kroy2@ua.edu</a></p></div>
+</article>
+<article>
+<img src="assets/organizers/apurva-narayan.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://space.uwo.ca/people/our-members/narayan-apurva/index.html">Apurva Narayan</a></h4>
+<span>Western University</span><p><a href="mailto:apurva.narayan@uwo.ca">apurva.narayan@uwo.ca</a></p></div>
+</article>
 </div>
 
 ### Organizing committee
 
-| Name | Affiliation | Focus |
-| --- | --- | --- |
-| [Shahram Rahimi](https://eng.ua.edu/eng-directory/dr-shahram-rahimi/) | The University of Alabama | Research program and invitations |
-| [Subash Neupane](https://eng.ua.edu/eng-directory/dr-subash-neupane/) | The University of Alabama | Evaluation and applications |
-| [Noorbakhsh Amiri Golilarz](https://eng.ua.edu/eng-directory/dr-noorbakhsh-amiri-golilarz/) | The University of Alabama | Cognitive systems |
-| [Himanshu Tripathi](https://sites.ua.edu/brains/team/) | The University of Alabama | Student coordination |
-| [Ashraf Abdul-Muumin](https://github.com/chirix33) | The University of Alabama | Student coordination |
-| Runjhun Saran Narayan | University of Waterloo | Program coordination |
-| Hong Qin | Old Dominion University | Formal verification |
-| Umair Rehman | Western University | Outreach and demonstrations |
-| Ilia Sucholutsky | Purdue University | Human–AI alignment and outreach |
-| Dhanashree Lele | University of Illinois System | Deployment and practitioner engagement |
-| Biplav Srivastava | University of South Carolina | Neuro-symbolic AI and benchmarks |
-| Abhinav Mathur | Google | Responsible AI and deployment |
-| Pragya Sharma | Nationwide | Risk analytics and evaluation |
-| Björn Krüger | University of Bonn | Digital health and telemedicine |
+<div class="roster committee">
+<article>
+<img src="assets/organizers/shahram-rahimi.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://eng.ua.edu/eng-directory/dr-shahram-rahimi/">Shahram Rahimi</a></h4>
+<span>The University of Alabama</span><p>Research program and invitations</p></div>
+</article>
+<article>
+<img src="assets/organizers/subash-neupane.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://eng.ua.edu/eng-directory/dr-subash-neupane/">Subash Neupane</a></h4>
+<span>The University of Alabama</span><p>Evaluation and applications</p></div>
+</article>
+<article>
+<img src="assets/organizers/noorbakhsh-amiri-golilarz.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://eng.ua.edu/eng-directory/dr-noorbakhsh-amiri-golilarz/">Noorbakhsh Amiri Golilarz</a></h4>
+<span>The University of Alabama</span><p>Cognitive systems</p></div>
+</article>
+<article>
+<img src="assets/organizers/himanshu-tripathi.png" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://sites.ua.edu/brains/team/">Himanshu Tripathi</a></h4>
+<span>The University of Alabama</span><p>Student coordination</p></div>
+</article>
+<article>
+<img src="assets/organizers/ashraf-abdul-muumin.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://github.com/chirix33">Ashraf Abdul-Muumin</a></h4>
+<span>The University of Alabama</span><p>Student coordination</p></div>
+</article>
+<article>
+<img src="assets/organizers/runjhun-saran-narayan.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://rsaran-bioai.github.io/">Runjhun Saran Narayan</a></h4>
+<span>University of Waterloo</span><p>Program coordination</p></div>
+</article>
+<article>
+<img src="assets/organizers/hong-qin.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://www.odu.edu/directory/hong-qin">Hong Qin</a></h4>
+<span>Old Dominion University</span><p>Formal verification</p></div>
+</article>
+<article>
+<img src="assets/organizers/umair-rehman.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://boneandjoint.uwo.ca/people/our-members/umair-rehman/index.html">Umair Rehman</a></h4>
+<span>Western University</span><p>Outreach and demonstrations</p></div>
+</article>
+<article>
+<img src="assets/organizers/ilia-sucholutsky.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://aitplab.org/press/">Ilia Sucholutsky</a></h4>
+<span>Purdue University</span><p>Human–AI alignment and outreach</p></div>
+</article>
+<article>
+<img src="assets/organizers/dhanashree-lele.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://meetings.informs.org/wordpress/regional-analytics-sanfrancisco2025/conference-core-committee/">Dhanashree Lele</a></h4>
+<span>University of Illinois System</span><p>Deployment and practitioner engagement</p></div>
+</article>
+<article>
+<img src="assets/organizers/biplav-srivastava.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/srivastava.php">Biplav Srivastava</a></h4>
+<span>University of South Carolina</span><p>Neuro-symbolic AI and benchmarks</p></div>
+</article>
+<article>
+<img src="assets/organizers/abhinav-mathur.png" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://research.google/people/abhinavmathur/">Abhinav Mathur</a></h4>
+<span>Google</span><p>Responsible AI and deployment</p></div>
+</article>
+<article>
+<img src="assets/organizers/pragya-sharma.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4>Pragya Sharma</h4>
+<span>Nationwide</span><p>Risk analytics and evaluation</p></div>
+</article>
+<article>
+<img src="assets/organizers/bjorn-kruger.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://lamarr-institute.org/person/kruger-bjorn/">Björn Krüger</a></h4>
+<span>University of Bonn</span><p>Digital health and telemedicine</p></div>
+</article>
+</div>
 
 ### Steering organizers
 
-- [Alessandro Oltramari](https://carnegiebosch.cmu.edu/team/bios/oltramari-alessandro.html), Bosch Research and Carnegie Bosch Institute
-- [Amit Sheth](https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/amitsheth.php), University of South Carolina
+<div class="roster steering">
+<article>
+<img src="assets/organizers/alessandro-oltramari.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://carnegiebosch.cmu.edu/team/bios/oltramari-alessandro.html">Alessandro Oltramari</a></h4>
+<span>Bosch Research and Carnegie Bosch Institute</span></div>
+</article>
+<article>
+<img src="assets/organizers/amit-sheth.jpg" alt="" width="100" height="100" loading="lazy">
+<div><h4><a href="https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/amitsheth.php">Amit Sheth</a></h4>
+<span>University of South Carolina</span></div>
+</article>
+</div>

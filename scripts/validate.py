@@ -38,7 +38,8 @@ for template in [index, cfp]:
     assert 'include_relative README.md' in template and 'layout: default' in template
     for marker in re.findall(r"split: '(<!-- .*? -->)'", template):
         assert readme.count(marker) == 1, marker
-assert "split: '<!-- attendance -->' | last" in cfp
+assert "split: '<!-- speakers -->' | last" in cfp
+assert readme.index('<!-- speakers -->') < readme.index('<!-- attendance -->')
 assert readme.index('<!-- organizers -->') > readme.index('<!-- attendance -->')
 assert "split: '<!-- topics -->'" in cfp and "split: '<!-- formats -->'" in cfp
 assert readme.split('<!-- topics -->')[1].split('<!-- formats -->')[0].count('- **') == 5
@@ -60,15 +61,29 @@ for name in [leads[0]] + ua + steering + industry:
     assert name in proposal and name in pdf_text, name
 speakers = readme.split('id="speakers"')[1].split('<!-- attendance -->')[0]
 assert 'under consideration' in speakers
-for name in ['Suchi Saria', 'Artur d’Avila Garcez', 'Clark Barrett'] + industry:
+academic = ['Suchi Saria', 'Artur d’Avila Garcez', 'Clark Barrett']
+for name in academic + industry:
     assert name in speakers, name
+
+# The homepage and call use the same people, portraits and profile links.
+portraits = []
+for section, roster in [(speakers, academic + industry), (chairs, leads),
+                        (committee, ua + partners), (advisors, steering)]:
+    cards = re.findall(r'<article>(.*?)</article>', section, re.S)
+    assert len(cards) == len(roster), 'Missing person or duplicate profile'
+    for person in roster:
+        card, = [c for c in cards if person in c]
+        path, = re.findall(r'<img src="(assets/organizers/[^"]+)"', card)
+        assert (root / path).is_file(), f'Missing portrait for {person}'
+        portraits.append(path)
+assert len(portraits) == len(set(portraits)), 'Duplicate portrait in roster'
 
 schedule = readme.split('id="program"')[1].split('id="speakers"')[0]
 mon, tue, wed = re.split(r'<h3 id="(?:monday|tuesday|wednesday)">', schedule)[1:]
 assert mon.count('Academic talk') == 3 and 'Oral presentations' in mon and 'Poster session' in mon
 assert 'full and short papers' in mon and '17:30–18:30 | AAAI reception' in mon
 for name in industry:
-    assert name not in mon and name in tue and name in cfp
+    assert name not in mon and name in tue and name in speakers
 assert '09:00–09:40 | Invited talk and discussion · Nigel Glenday' in tue
 assert '09:40–10:20 | Invited talk and discussion · Raj Krishnan' in tue
 assert '17:30–18:30 | AAAI plenary' in tue
