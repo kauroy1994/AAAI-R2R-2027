@@ -245,7 +245,7 @@ The symposium runs March 22–24, 2027, at Santa Clara University in Santa Clara
 <div class="roster steering">
 <article>
 <img src="assets/organizers/alessandro-oltramari.jpg" alt="" width="100" height="100" loading="lazy">
-<div><h4><a href="https://carnegiebosch.cmu.edu/team/bios/oltramari-alessandro.html">Alessandro Oltramari</a></h4>
+<div><h4><a href="https://www.bosch.com/research/about-bosch-research/our-research-experts/alessandro-oltramari/">Alessandro Oltramari</a></h4>
 <span>Bosch Research and Carnegie Bosch Institute</span></div>
 </article>
 <article>
