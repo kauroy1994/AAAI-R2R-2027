@@ -33,7 +33,7 @@ We welcome studies in healthcare, industry and public services, as well as work 
 <!-- formats -->
 <h2 id="participation">Call for Participation</h2>
 
-Submit your paper or tool demonstration through [EasyChair](https://easychair.org/conferences/submission_new?a=38163834) by **January 29, 2027**. Select **Reasoning to Readiness (R2R)** in the [SSS-27 submission system](https://easychair.org/conferences/?conf=sss27).
+Submit your paper or tool demonstration through [EasyChair](https://easychair.org/conferences/submission_new?a=38163834) by **January 21, 2027**. Select **Reasoning to Readiness (R2R)** in the [SSS-27 submission system](https://easychair.org/conferences/?conf=sss27).
 
 | Submission | Length | Presentation |
 | --- | --- | --- |
