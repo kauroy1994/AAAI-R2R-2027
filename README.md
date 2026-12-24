@@ -33,7 +33,7 @@ We welcome studies in healthcare, industry and public services, as well as work 
 <!-- formats -->
 <h2 id="participation">Call for Participation</h2>
 
-We invite full papers, short papers and tool demonstrations. **Submissions are due January 21, 2027**, through EasyChair.
+Submit your paper or tool demonstration through [EasyChair](https://easychair.org/conferences/submission_new?a=38163834) by **January 29, 2027**. Select **Reasoning to Readiness (R2R)** in the [SSS-27 submission system](https://easychair.org/conferences/?conf=sss27).
 
 | Submission | Length | Presentation |
 | --- | --- | --- |
@@ -42,6 +42,12 @@ We invite full papers, short papers and tool demonstrations. **Submissions are d
 | Tool demonstration | 2 pages | Live demonstration on Tuesday |
 
 Use the [AAAI 2027 Author Kit](https://aaai.org/authorkit27/) for all three formats. Include an abstract, even for a tool demonstration. You may add an appendix of up to **2 pages** and **unlimited references** beyond the page limits above.
+
+<h3 id="author-policy">Author anonymity and preprints</h3>
+
+R2R uses single-anonymous review. Include all authors’ names and affiliations in the PDF. Reviewers remain anonymous.
+
+You may post your own preprint on arXiv or a similar server without the AAAI copyright notice. Do not cite, link to or redistribute AAAI-endorsed preprints. Cite the published paper once available.
 
 <!-- endformats -->
 [Read the submission instructions](cfp.html#submission)

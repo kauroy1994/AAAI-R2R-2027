@@ -6,7 +6,7 @@ The user Pages repository kauroy1994.github.io handles the previous symposium ad
 ## Updating the event
 
 - Edit the homepage in README.md. Preserve its section markers. The homepage starts at the overview marker. The call at cfp.html includes the same research topics, format table, attendance details and organizer list.
-- When AAAI supplies the R2R submission URL, set easychair_url in _config.yml to the quoted HTTPS URL. Check the conference and track before publishing. An empty setting shows the pending message.
+- Keep the submission link in _config.yml, the shared README call and the downloadable call identical. Check that the SSS-27 sign-in link is also available.
 - For a deadline change, update the README, call, shared layout and tests. Check AAAI’s listing against the R2R deadline.
 - Keep the title in _config.yml and _layouts/default.html consistent. The CSS and banner live under assets.
 - Check names, roles and program times with the leads before announcing changes. Use Santa Clara local time for the program.

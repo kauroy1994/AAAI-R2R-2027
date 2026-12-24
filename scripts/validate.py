@@ -117,7 +117,7 @@ for i, day in enumerate([mon, tue, wed]):
     assert end == ['17:00','17:00','12:30'][i]
 
 for text in [readme, cfp, layout]:
-    assert 'January 21, 2027' in text
+    assert 'January 29, 2027' in text
 for text in [layout, cfp]:
     assert 'February 12' in text and 'February 26' in text
 for line in ['Full paper | 6–8 pages', 'Short paper | 4 pages', 'Tool demonstration | 2 pages',
@@ -126,7 +126,18 @@ for line in ['Full paper | 6–8 pages', 'Short paper | 4 pages', 'Tool demonstr
     assert line in readme, line
 assert 'site.easychair_url' in cfp and 'EasyChair' in cfp
 url = re.search(r'^easychair_url:(.*)$', config, re.M)[1].strip(' "\'')
-assert not url or url.startswith('https://easychair.org/')
+assert url.startswith('https://easychair.org/') and f'[EasyChair]({url})' in readme
+assert 'site.easychair_url' in layout
+call = PdfReader(root / 'assets/R2R-Call-for-Participation-AAAI.pdf')
+call_text = ' '.join(' '.join(page.extract_text() for page in call.pages).split())
+call_links = {ref.get_object().get('/A', {}).get('/URI') for page in call.pages
+              for ref in page.get('/Annots', [])}
+assert url in call_links and 'https://easychair.org/conferences/?conf=sss27' in call_links
+for source in [readme, cfp, layout, call_text]:
+    assert 'January 21' not in source
+for source in [readme.split('<!-- formats -->')[1].split('<!-- endformats -->')[0], call_text]:
+    for phrase in ['January 29, 2027', 'single-anonymous', 'affiliations', 'arXiv', 'AAAI copyright notice']:
+        assert phrase in source, phrase
 ids = set(re.findall(r'id="([^"]+)"', layout + readme + cfp))
 for target in re.findall(r'(?:href|src)="([^"]+)"|\]\(([^)]+)\)', readme+cfp+layout):
     link = ''.join(target)

@@ -2,7 +2,7 @@
 layout: default
 call: true
 title: Call for Participation
-description: Submit full papers, short papers or tool demonstrations to Reasoning to Readiness by January 21, 2027. AAAI Spring Symposium at Santa Clara University.
+description: Submit full papers, short papers or tool demonstrations to Reasoning to Readiness by January 29, 2027. AAAI Spring Symposium at Santa Clara University.
 ---
 {% capture source %}{% include_relative README.md %}{% endcapture %}
 {{ source | split: '<!-- formats -->' | last | split: '<!-- endformats -->' | first | replace: 'Call for Participation', 'Submission formats' | markdownify }}
@@ -11,15 +11,10 @@ description: Submit full papers, short papers or tool demonstrations to Reasonin
 <ol>
   <li>Choose a format and prepare a PDF using the <a href="https://aaai.org/authorkit27/">AAAI Author Kit (ZIP)</a>. Include the abstract in the main text.</li>
   <li>Describe the question or task, the method you used and the evidence behind your conclusions. For demonstrations, explain what the audience will see and how the tool responds when something goes wrong.</li>
-  <li>Submit your PDF to R2R through EasyChair by <strong>January 21, 2027</strong>.</li>
+  <li>Submit your PDF to R2R through EasyChair by <strong>January 29, 2027</strong>.</li>
 </ol>
 <div class="notice" id="easychair">
-{% if site.easychair_url %}
 <a class="button" href="{{ site.easychair_url | escape }}">Submit to R2R on EasyChair ↗</a>
-{% else %}
-<strong>EasyChair submission link</strong>
-<p>We’ll post the R2R submission link here as soon as AAAI provides it.</p>
-{% endif %}
 </div>
 <h2 id="scope">What we welcome</h2>
 <p>When should an AI system act, ask for more information or defer to a person? We invite researchers, clinicians, students and practitioners to share results and tools that help answer that question.</p>

@@ -7,7 +7,7 @@ markdown: kramdown
 kramdown:
   input: GFM
   hard_wrap: false
-easychair_url:
+easychair_url: "https://easychair.org/conferences/submission_new?a=38163834"
 exclude:
   - scripts
   - build
