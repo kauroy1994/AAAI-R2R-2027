@@ -33,7 +33,7 @@ We welcome studies in healthcare, industry and public services, as well as work 
 <!-- formats -->
 <h2 id="participation">Call for Participation</h2>
 
-Submit your paper or tool demonstration through [EasyChair](https://easychair.org/conferences/submission_new?a=38163834) by **January 21, 2027**. Select **Reasoning to Readiness (R2R)** in the [SSS-27 submission system](https://easychair.org/conferences/?conf=sss27).
+**Submissions are open until January 21, 2027.** Sign in to [EasyChair](https://easychair.org/conferences/?conf=sss27) for SSS-27, start a new submission and select **Reasoning to Readiness (R2R)**.
 
 | Submission | Length | Presentation |
 | --- | --- | --- |
@@ -41,13 +41,17 @@ Submit your paper or tool demonstration through [EasyChair](https://easychair.or
 | Short paper | 4 pages | Oral presentation or poster on Monday |
 | Tool demonstration | 2 pages | Live demonstration on Tuesday |
 
-Use the [AAAI 2027 Author Kit](https://aaai.org/authorkit27/) for all three formats. Include an abstract, even for a tool demonstration. You may add an appendix of up to **2 pages** and **unlimited references** beyond the page limits above.
+Use the standard [AAAI 2027 Author Kit](https://aaai.org/wp-content/uploads/2026/10/AuthorKit27.zip) for all three formats. Keep the AAAI layout, fonts and margins unchanged. R2R has no separate template. Include an abstract, even for a tool demonstration. You may add an appendix of up to **2 pages** and **unlimited references** beyond the page limits above.
 
 <h3 id="author-policy">Author anonymity and preprints</h3>
 
-R2R uses single-anonymous review. Include all authors’ names and affiliations in the PDF. Reviewers remain anonymous.
+R2R uses single-anonymous review. Include all authors’ names and affiliations in the PDF. Cite your own work as you would any other paper, with full references. Reviewers remain anonymous.
 
 You may post your own preprint on arXiv or a similar server without the AAAI copyright notice. Do not cite, link to or redistribute AAAI-endorsed preprints. Cite the published paper once available.
+
+<h3 id="short-papers">How many short papers will be accepted?</h3>
+
+Full and short papers share two oral sessions and a poster session on Monday, March 22. The number of short-paper talks and posters will depend on the submissions we receive. It’s too early to estimate an acceptance rate. We’ll tell accepted authors their presentation format by **February 12, 2027**.
 
 <!-- endformats -->
 [Read the submission instructions](cfp.html#submission)
